@@ -1,0 +1,509 @@
+lugar,operacion,tipo,n,mediana_local,p25_local,p75_local,mediana_usd,mediana_m2_local,moneda,pais,estudio_url,periodo
+"Aclimação, São Paulo (Brasil)",alquiler,todos,166,3875,2641.0,8500.0,682,53.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-aclimacao-sao-paulo-brasil,diciembre de 2026
+"Aclimação, São Paulo (Brasil)",alquiler,Apartamentos,116,3490,,,615,57.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-aclimacao-sao-paulo-brasil,diciembre de 2026
+"Aclimação, São Paulo (Brasil)",alquiler,Casas,31,9000,,,1585,41.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-aclimacao-sao-paulo-brasil,diciembre de 2026
+"Água Branca, São Paulo (Brasil)",alquiler,todos,94,2700,2291.0,4150.0,475,64.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-agua-branca-sao-paulo-brasil,diciembre de 2026
+"Água Branca, São Paulo (Brasil)",alquiler,Apartamentos,83,2838,,,500,65.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-agua-branca-sao-paulo-brasil,diciembre de 2026
+"Água Fria, São Paulo (Brasil)",alquiler,todos,79,2900,1995.0,4225.0,511,44.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-agua-fria-sao-paulo-brasil,diciembre de 2026
+"Água Fria, São Paulo (Brasil)",alquiler,Apartamentos,47,2500,,,440,59.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-agua-fria-sao-paulo-brasil,diciembre de 2026
+"Água Verde, Curitiba (Brasil)",alquiler,todos,66,2500,2313.0,4749.0,440,48.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-agua-verde-curitiba-brasil,diciembre de 2026
+"Água Verde, Curitiba (Brasil)",alquiler,Apartamentos,50,3112,,,548,43.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-agua-verde-curitiba-brasil,diciembre de 2026
+"Alto da Boa Vista, São Paulo (Brasil)",alquiler,todos,34,23000,13500.0,33625.0,4050,55.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-alto-da-boa-vista-sao-paulo-brasil,diciembre de 2026
+"Alto da Glória, Curitiba (Brasil)",alquiler,todos,35,10080,7422.0,10925.0,1775,220.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-alto-da-gloria-curitiba-brasil,diciembre de 2026
+"Alto da Lapa, São Paulo (Brasil)",alquiler,todos,31,7485,3645.0,11280.0,1318,60.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-alto-da-lapa-sao-paulo-brasil,diciembre de 2026
+"Alto de Pinheiros, São Paulo (Brasil)",alquiler,todos,37,16000,11100.0,24800.0,2817,58.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-alto-de-pinheiros-sao-paulo-brasil,diciembre de 2026
+"Anchieta, Belo Horizonte (Brasil)",alquiler,todos,30,4890,3535.0,5800.0,861,45.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-anchieta-belo-horizonte-brasil,diciembre de 2026
+"Anil, Rio de Janeiro (Brasil)",alquiler,todos,62,3800,2537.0,5790.0,669,32.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-anil-rio-de-janeiro-brasil,diciembre de 2026
+"Anil, Rio de Janeiro (Brasil)",alquiler,Apartamentos,31,2590,,,456,44.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-anil-rio-de-janeiro-brasil,diciembre de 2026
+"Anil, Rio de Janeiro (Brasil)",alquiler,Casas,30,5927,,,1044,18.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-anil-rio-de-janeiro-brasil,diciembre de 2026
+"Artur Alvim, São Paulo (Brasil)",alquiler,todos,51,1500,1312.0,1759.0,264,37.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-artur-alvim-sao-paulo-brasil,diciembre de 2026
+"Artur Alvim, São Paulo (Brasil)",alquiler,Apartamentos,38,1500,,,264,37.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-artur-alvim-sao-paulo-brasil,diciembre de 2026
+"Asa Norte, Brasília (Brasil)",alquiler,todos,127,3600,1325.0,4800.0,634,57.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-asa-norte-brasilia-brasil,diciembre de 2026
+"Asa Norte, Brasília (Brasil)",alquiler,Apartamentos,62,3700,,,651,65.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-asa-norte-brasilia-brasil,diciembre de 2026
+"Asa Norte, Brasília (Brasil)",alquiler,Otros,65,3300,,,581,54.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-asa-norte-brasilia-brasil,diciembre de 2026
+"Asa Sul, Brasília (Brasil)",alquiler,todos,67,3480,1350.0,5400.0,613,44.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-asa-sul-brasilia-brasil,diciembre de 2026
+"Asa Sul, Brasília (Brasil)",alquiler,Otros,51,3800,,,669,31.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-asa-sul-brasilia-brasil,diciembre de 2026
+"Auxiliadora, Porto Alegre (Brasil)",alquiler,todos,91,3963,3075.0,5645.0,698,68.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-auxiliadora-porto-alegre-brasil,diciembre de 2026
+"Auxiliadora, Porto Alegre (Brasil)",alquiler,Apartamentos,70,4063,,,715,57.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-auxiliadora-porto-alegre-brasil,diciembre de 2026
+"Azenha, Porto Alegre (Brasil)",alquiler,todos,44,2745,2037.0,4062.0,483,41.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-azenha-porto-alegre-brasil,diciembre de 2026
+"Azenha, Porto Alegre (Brasil)",alquiler,Apartamentos,32,2600,,,458,44.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-azenha-porto-alegre-brasil,diciembre de 2026
+"Barra da Tijuca, Rio de Janeiro (Brasil)",alquiler,todos,386,8000,5500.0,14000.0,1409,68.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-barra-da-tijuca-rio-de-janeiro-brasil,diciembre de 2026
+"Barra da Tijuca, Rio de Janeiro (Brasil)",alquiler,Apartamentos,327,7600,,,1338,69.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-barra-da-tijuca-rio-de-janeiro-brasil,diciembre de 2026
+"Barra da Tijuca, Rio de Janeiro (Brasil)",alquiler,Casas,38,23000,,,4050,50.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-barra-da-tijuca-rio-de-janeiro-brasil,diciembre de 2026
+"Barra Funda, São Paulo (Brasil)",alquiler,todos,152,2935,2219.0,4000.0,517,70.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-barra-funda-sao-paulo-brasil,diciembre de 2026
+"Barra Funda, São Paulo (Brasil)",alquiler,Apartamentos,134,2980,,,525,71.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-barra-funda-sao-paulo-brasil,diciembre de 2026
+"Barra Olímpica, Rio de Janeiro (Brasil)",alquiler,todos,83,4400,3200.0,5490.0,775,60.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-barra-olimpica-rio-de-janeiro-brasil,diciembre de 2026
+"Barra Olímpica, Rio de Janeiro (Brasil)",alquiler,Apartamentos,78,4300,,,757,61.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-barra-olimpica-rio-de-janeiro-brasil,diciembre de 2026
+"Barro Preto, Belo Horizonte (Brasil)",alquiler,todos,33,4200,3400.0,5900.0,740,40.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-barro-preto-belo-horizonte-brasil,diciembre de 2026
+"Batel, Curitiba (Brasil)",alquiler,todos,53,5000,2600.0,7800.0,880,76.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-batel-curitiba-brasil,diciembre de 2026
+"Batel, Curitiba (Brasil)",alquiler,Apartamentos,36,5495,,,968,53.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-batel-curitiba-brasil,diciembre de 2026
+"Bela Vista, Porto Alegre (Brasil)",alquiler,todos,52,4873,3470.0,9250.0,858,55.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-bela-vista-porto-alegre-brasil,diciembre de 2026
+"Bela Vista, Porto Alegre (Brasil)",alquiler,Apartamentos,41,5400,,,951,56.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-bela-vista-porto-alegre-brasil,diciembre de 2026
+"Bela Vista, São Paulo (Brasil)",alquiler,todos,402,3000,2200.0,4000.0,528,74.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-bela-vista-sao-paulo-brasil,diciembre de 2026
+"Bela Vista, São Paulo (Brasil)",alquiler,Apartamentos,309,3200,,,563,74.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-bela-vista-sao-paulo-brasil,diciembre de 2026
+"Bela Vista, São Paulo (Brasil)",alquiler,Estudios y apartaestudios,74,2330,,,410,79.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-bela-vista-sao-paulo-brasil,diciembre de 2026
+"Belém, São Paulo (Brasil)",alquiler,todos,61,2510,1980.0,3900.0,442,60.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-belem-sao-paulo-brasil,diciembre de 2026
+"Belém, São Paulo (Brasil)",alquiler,Apartamentos,50,2550,,,449,62.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-belem-sao-paulo-brasil,diciembre de 2026
+"Belenzinho, São Paulo (Brasil)",alquiler,todos,49,2300,1900.0,3500.0,405,63.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-belenzinho-sao-paulo-brasil,diciembre de 2026
+"Belenzinho, São Paulo (Brasil)",alquiler,Apartamentos,37,3000,,,528,62.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-belenzinho-sao-paulo-brasil,diciembre de 2026
+Belo Horizonte (Brasil),alquiler,todos,3085,3750,2600.0,5782.0,660,39.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),alquiler,Apartamentos,1926,3600,,,634,42.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),alquiler,Casas,723,5000,,,880,25.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),alquiler,Estudios y apartaestudios,156,1782,,,314,62.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),alquiler,Otros,280,3400,,,599,42.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-belo-horizonte-brasil,diciembre de 2026
+"Belvedere, Belo Horizonte (Brasil)",alquiler,todos,36,15635,6690.0,22036.0,2753,59.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-belvedere-belo-horizonte-brasil,diciembre de 2026
+"Bigorrilho, Curitiba (Brasil)",alquiler,todos,46,3900,3200.0,6373.0,687,55.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-bigorrilho-curitiba-brasil,diciembre de 2026
+"Bigorrilho, Curitiba (Brasil)",alquiler,Apartamentos,41,3900,,,687,54.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-bigorrilho-curitiba-brasil,diciembre de 2026
+"Boa Vista, Porto Alegre (Brasil)",alquiler,todos,76,3500,2900.0,4816.0,616,68.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-boa-vista-porto-alegre-brasil,diciembre de 2026
+"Boa Vista, Porto Alegre (Brasil)",alquiler,Apartamentos,52,3510,,,618,63.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-boa-vista-porto-alegre-brasil,diciembre de 2026
+"Bom Jesus, Porto Alegre (Brasil)",alquiler,todos,44,3081,2200.0,3513.0,542,44.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-bom-jesus-porto-alegre-brasil,diciembre de 2026
+"Bom Jesus, Porto Alegre (Brasil)",alquiler,Apartamentos,38,2733,,,481,46.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-bom-jesus-porto-alegre-brasil,diciembre de 2026
+"Bosque da Saúde, São Paulo (Brasil)",alquiler,todos,83,3100,2383.0,3900.0,546,55.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-bosque-da-saude-sao-paulo-brasil,diciembre de 2026
+"Bosque da Saúde, São Paulo (Brasil)",alquiler,Apartamentos,44,3200,,,563,54.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-bosque-da-saude-sao-paulo-brasil,diciembre de 2026
+"Botafogo, Rio de Janeiro (Brasil)",alquiler,todos,74,5625,4000.0,7440.0,990,84.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-botafogo-rio-de-janeiro-brasil,diciembre de 2026
+"Botafogo, Rio de Janeiro (Brasil)",alquiler,Apartamentos,61,5650,,,995,80.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-botafogo-rio-de-janeiro-brasil,diciembre de 2026
+"Brás de Pina, Rio de Janeiro (Brasil)",alquiler,todos,32,1175,1010.0,1538.0,207,18.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-bras-de-pina-rio-de-janeiro-brasil,diciembre de 2026
+"Brás, São Paulo (Brasil)",alquiler,todos,90,2203,1800.0,2800.0,388,50.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-bras-sao-paulo-brasil,diciembre de 2026
+"Brás, São Paulo (Brasil)",alquiler,Apartamentos,77,2300,,,405,49.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-bras-sao-paulo-brasil,diciembre de 2026
+Brasil,alquiler,todos,33852,3120,2000.0,5400.0,549,47.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-brasil,diciembre de 2026
+Brasil,alquiler,Apartamentos,22255,3100,,,546,51.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-brasil,diciembre de 2026
+Brasil,alquiler,Casas,6077,4147,,,730,27.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-brasil,diciembre de 2026
+Brasil,alquiler,Estudios y apartaestudios,2731,2500,,,440,89.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-brasil,diciembre de 2026
+Brasil,alquiler,Otros,2789,3255,,,573,41.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-brasil,diciembre de 2026
+Brasília (Brasil),alquiler,todos,283,4000,2050.0,5100.0,704,53.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-brasilia-brasil,diciembre de 2026
+Brasília (Brasil),alquiler,Apartamentos,109,3480,,,613,76.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-brasilia-brasil,diciembre de 2026
+Brasília (Brasil),alquiler,Casas,39,5000,,,880,29.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-brasilia-brasil,diciembre de 2026
+Brasília (Brasil),alquiler,Otros,135,4000,,,704,42.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-brasilia-brasil,diciembre de 2026
+"Brooklin Paulista, São Paulo (Brasil)",alquiler,todos,60,6000,3500.0,8500.0,1056,87.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-brooklin-paulista-sao-paulo-brasil,diciembre de 2026
+"Brooklin Paulista, São Paulo (Brasil)",alquiler,Apartamentos,46,6400,,,1127,93.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-brooklin-paulista-sao-paulo-brasil,diciembre de 2026
+"Brooklin, São Paulo (Brasil)",alquiler,todos,486,6210,3612.0,10871.0,1093,95.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-brooklin-sao-paulo-brasil,diciembre de 2026
+"Brooklin, São Paulo (Brasil)",alquiler,Apartamentos,310,7055,,,1242,98.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-brooklin-sao-paulo-brasil,diciembre de 2026
+"Brooklin, São Paulo (Brasil)",alquiler,Casas,75,10000,,,1761,45.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-brooklin-sao-paulo-brasil,diciembre de 2026
+"Brooklin, São Paulo (Brasil)",alquiler,Estudios y apartaestudios,83,3000,,,528,109.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-brooklin-sao-paulo-brasil,diciembre de 2026
+"Buritis, Belo Horizonte (Brasil)",alquiler,todos,208,4400,3258.0,5825.0,775,45.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-buritis-belo-horizonte-brasil,diciembre de 2026
+"Buritis, Belo Horizonte (Brasil)",alquiler,Apartamentos,185,4500,,,792,46.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-buritis-belo-horizonte-brasil,diciembre de 2026
+"Butantã, São Paulo (Brasil)",alquiler,todos,229,3300,2790.0,4500.0,581,100.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-butanta-sao-paulo-brasil,diciembre de 2026
+"Butantã, São Paulo (Brasil)",alquiler,Apartamentos,150,3335,,,587,101.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-butanta-sao-paulo-brasil,diciembre de 2026
+"Butantã, São Paulo (Brasil)",alquiler,Estudios y apartaestudios,54,2800,,,493,108.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-butanta-sao-paulo-brasil,diciembre de 2026
+"Cambuci, São Paulo (Brasil)",alquiler,todos,155,2473,1800.0,3205.0,435,53.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-cambuci-sao-paulo-brasil,diciembre de 2026
+"Cambuci, São Paulo (Brasil)",alquiler,Apartamentos,119,2400,,,423,54.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-cambuci-sao-paulo-brasil,diciembre de 2026
+"Campo Belo, São Paulo (Brasil)",alquiler,todos,297,5200,3500.0,11500.0,916,86.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-campo-belo-sao-paulo-brasil,diciembre de 2026
+"Campo Belo, São Paulo (Brasil)",alquiler,Apartamentos,244,5200,,,916,89.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-campo-belo-sao-paulo-brasil,diciembre de 2026
+"Campo Belo, São Paulo (Brasil)",alquiler,Casas,32,8750,,,1541,38.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-campo-belo-sao-paulo-brasil,diciembre de 2026
+"Campo Grande, Rio de Janeiro (Brasil)",alquiler,todos,352,1145,900.0,1711.0,202,21.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-campo-grande-rio-de-janeiro-brasil,diciembre de 2026
+"Campo Grande, Rio de Janeiro (Brasil)",alquiler,Apartamentos,253,1000,,,176,22.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-campo-grande-rio-de-janeiro-brasil,diciembre de 2026
+"Campo Grande, Rio de Janeiro (Brasil)",alquiler,Casas,97,1997,,,352,19.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-campo-grande-rio-de-janeiro-brasil,diciembre de 2026
+"Campo Grande, São Paulo (Brasil)",alquiler,todos,31,2000,1775.0,2850.0,352,48.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-campo-grande-sao-paulo-brasil,diciembre de 2026
+"Campos Elíseos, São Paulo (Brasil)",alquiler,todos,62,1700,1213.0,2463.0,299,52.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-campos-eliseos-sao-paulo-brasil,diciembre de 2026
+"Campos Elíseos, São Paulo (Brasil)",alquiler,Apartamentos,42,1985,,,350,52.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-campos-eliseos-sao-paulo-brasil,diciembre de 2026
+"Cangaíba, São Paulo (Brasil)",alquiler,todos,45,1600,1270.0,2410.0,282,29.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-cangaiba-sao-paulo-brasil,diciembre de 2026
+Canoas (Brasil),alquiler,todos,156,2200,1500.0,3300.0,387,33.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-canoas-brasil,diciembre de 2026
+Canoas (Brasil),alquiler,Apartamentos,56,2000,,,352,33.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-canoas-brasil,diciembre de 2026
+Canoas (Brasil),alquiler,Otros,79,2000,,,352,35.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-canoas-brasil,diciembre de 2026
+"Carlos Prates, Belo Horizonte (Brasil)",alquiler,todos,35,3100,2250.0,5675.0,546,40.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-carlos-prates-belo-horizonte-brasil,diciembre de 2026
+"Casa Verde, São Paulo (Brasil)",alquiler,todos,52,2700,2030.0,3525.0,475,43.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-casa-verde-sao-paulo-brasil,diciembre de 2026
+"Casa Verde, São Paulo (Brasil)",alquiler,Apartamentos,36,2842,,,500,51.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-casa-verde-sao-paulo-brasil,diciembre de 2026
+"Castelo, Belo Horizonte (Brasil)",alquiler,todos,72,3800,3150.0,6073.0,669,40.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-castelo-belo-horizonte-brasil,diciembre de 2026
+"Castelo, Belo Horizonte (Brasil)",alquiler,Apartamentos,56,3570,,,629,40.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-castelo-belo-horizonte-brasil,diciembre de 2026
+"Cavalhada, Porto Alegre (Brasil)",alquiler,todos,67,1860,1380.0,2675.0,328,29.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-cavalhada-porto-alegre-brasil,diciembre de 2026
+"Cavalhada, Porto Alegre (Brasil)",alquiler,Apartamentos,53,1700,,,299,32.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-cavalhada-porto-alegre-brasil,diciembre de 2026
+"Centro, Belo Horizonte (Brasil)",alquiler,todos,85,3375,2300.0,4900.0,594,35.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-belo-horizonte-brasil,diciembre de 2026
+"Centro, Belo Horizonte (Brasil)",alquiler,Apartamentos,50,3400,,,599,43.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-belo-horizonte-brasil,diciembre de 2026
+"Centro, Belo Horizonte (Brasil)",alquiler,Otros,34,2700,,,475,23.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-belo-horizonte-brasil,diciembre de 2026
+"Centro, Canoas (Brasil)",alquiler,todos,47,2200,1600.0,3250.0,387,32.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-canoas-brasil,diciembre de 2026
+"Centro, Curitiba (Brasil)",alquiler,todos,211,2500,2000.0,3020.0,440,64.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-curitiba-brasil,diciembre de 2026
+"Centro, Curitiba (Brasil)",alquiler,Apartamentos,117,2500,,,440,58.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-curitiba-brasil,diciembre de 2026
+"Centro, Curitiba (Brasil)",alquiler,Estudios y apartaestudios,64,2375,,,418,87.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-curitiba-brasil,diciembre de 2026
+"Centro, Esteio (Brasil)",alquiler,todos,34,2100,1700.0,3675.0,370,,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-esteio-brasil,diciembre de 2026
+"Centro, Florianópolis (Brasil)",alquiler,todos,57,4200,3000.0,8000.0,740,59.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-florianopolis-brasil,diciembre de 2026
+"Centro, Gravataí (Brasil)",alquiler,todos,57,1900,1100.0,4900.0,335,32.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-gravatai-brasil,diciembre de 2026
+"Centro, Gravataí (Brasil)",alquiler,Otros,43,1700,,,299,34.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-gravatai-brasil,diciembre de 2026
+"Centro Histórico, Porto Alegre (Brasil)",alquiler,todos,286,1947,1500.0,2590.0,343,42.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-historico-porto-alegre-brasil,diciembre de 2026
+"Centro Histórico, Porto Alegre (Brasil)",alquiler,Apartamentos,205,2000,,,352,40.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-historico-porto-alegre-brasil,diciembre de 2026
+"Centro Histórico, Porto Alegre (Brasil)",alquiler,Estudios y apartaestudios,65,1550,,,273,60.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-historico-porto-alegre-brasil,diciembre de 2026
+"Centro, Jacareí (Brasil)",alquiler,todos,32,2500,1390.0,4050.0,440,34.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-jacarei-brasil,diciembre de 2026
+"Centro, Jaraguá do Sul (Brasil)",alquiler,todos,62,3450,2700.0,6000.0,607,35.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-jaragua-do-sul-brasil,diciembre de 2026
+"Centro, Jaraguá do Sul (Brasil)",alquiler,Apartamentos,36,4050,,,713,32.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-jaragua-do-sul-brasil,diciembre de 2026
+"Centro, Novo Hamburgo (Brasil)",alquiler,todos,38,3600,2913.0,5375.0,634,44.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-novo-hamburgo-brasil,diciembre de 2026
+"Centro, Passo Fundo (Brasil)",alquiler,todos,78,2150,1525.0,4000.0,379,36.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-passo-fundo-brasil,diciembre de 2026
+"Centro, Passo Fundo (Brasil)",alquiler,Otros,43,1900,,,335,40.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-passo-fundo-brasil,diciembre de 2026
+"Centro, Pelotas (Brasil)",alquiler,todos,97,1900,1200.0,3350.0,335,26.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-pelotas-brasil,diciembre de 2026
+"Centro, Pelotas (Brasil)",alquiler,Apartamentos,45,1500,,,264,27.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-pelotas-brasil,diciembre de 2026
+"Centro, Pelotas (Brasil)",alquiler,Otros,35,2500,,,440,27.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-pelotas-brasil,diciembre de 2026
+"Centro, Rio de Janeiro (Brasil)",alquiler,todos,145,2500,1850.0,3500.0,440,62.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-rio-de-janeiro-brasil,diciembre de 2026
+"Centro, Rio de Janeiro (Brasil)",alquiler,Apartamentos,84,2725,,,480,57.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-rio-de-janeiro-brasil,diciembre de 2026
+"Centro, Rio de Janeiro (Brasil)",alquiler,Estudios y apartaestudios,49,2200,,,387,73.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-rio-de-janeiro-brasil,diciembre de 2026
+"Centro, Rio Grande (Brasil)",alquiler,todos,54,1300,863.0,1875.0,229,,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-rio-grande-brasil,diciembre de 2026
+"Centro, São Leopoldo (Brasil)",alquiler,todos,57,2780,1670.0,4225.0,489,31.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-sao-leopoldo-brasil,diciembre de 2026
+"Centro, São Paulo (Brasil)",alquiler,todos,60,2105,1750.0,2725.0,371,63.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-sao-paulo-brasil,diciembre de 2026
+"Centro, São Paulo (Brasil)",alquiler,Apartamentos,39,2500,,,440,63.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-centro-sao-paulo-brasil,diciembre de 2026
+"Cerqueira César, São Paulo (Brasil)",alquiler,todos,175,8000,5000.0,13000.0,1409,93.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-cerqueira-cesar-sao-paulo-brasil,diciembre de 2026
+"Cerqueira César, São Paulo (Brasil)",alquiler,Apartamentos,146,8500,,,1497,93.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-cerqueira-cesar-sao-paulo-brasil,diciembre de 2026
+"Chácara das Pedras, Porto Alegre (Brasil)",alquiler,todos,39,5630,3040.0,10750.0,991,36.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-chacara-das-pedras-porto-alegre-brasil,diciembre de 2026
+"Chácara Inglesa, São Paulo (Brasil)",alquiler,todos,51,4000,2845.0,6283.0,704,54.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-chacara-inglesa-sao-paulo-brasil,diciembre de 2026
+"Chácara Inglesa, São Paulo (Brasil)",alquiler,Apartamentos,35,4050,,,713,56.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-chacara-inglesa-sao-paulo-brasil,diciembre de 2026
+"Chácara Santo Antônio, São Paulo (Brasil)",alquiler,todos,134,3995,2700.0,6474.0,703,84.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-chacara-santo-antonio-sao-paulo-brasil,diciembre de 2026
+"Chácara Santo Antônio, São Paulo (Brasil)",alquiler,Apartamentos,83,4300,,,757,79.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-chacara-santo-antonio-sao-paulo-brasil,diciembre de 2026
+"Chácara Santo Antônio, São Paulo (Brasil)",alquiler,Estudios y apartaestudios,33,2650,,,467,108.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-chacara-santo-antonio-sao-paulo-brasil,diciembre de 2026
+"Cidade Baixa, Porto Alegre (Brasil)",alquiler,todos,114,2200,1593.0,3075.0,387,47.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-cidade-baixa-porto-alegre-brasil,diciembre de 2026
+"Cidade Baixa, Porto Alegre (Brasil)",alquiler,Apartamentos,83,2100,,,370,45.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-cidade-baixa-porto-alegre-brasil,diciembre de 2026
+"Cidade Monções, São Paulo (Brasil)",alquiler,todos,95,7200,4818.0,12350.0,1268,100.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-cidade-moncoes-sao-paulo-brasil,diciembre de 2026
+"Cidade Monções, São Paulo (Brasil)",alquiler,Apartamentos,78,7505,,,1321,104.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-cidade-moncoes-sao-paulo-brasil,diciembre de 2026
+"Consolação, São Paulo (Brasil)",alquiler,todos,299,3200,2691.0,4020.0,563,85.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-consolacao-sao-paulo-brasil,diciembre de 2026
+"Consolação, São Paulo (Brasil)",alquiler,Apartamentos,209,3500,,,616,75.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-consolacao-sao-paulo-brasil,diciembre de 2026
+"Consolação, São Paulo (Brasil)",alquiler,Estudios y apartaestudios,78,2875,,,506,104.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-consolacao-sao-paulo-brasil,diciembre de 2026
+"Copacabana, Rio de Janeiro (Brasil)",alquiler,todos,208,6700,5098.0,9270.0,1180,71.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-copacabana-rio-de-janeiro-brasil,diciembre de 2026
+"Copacabana, Rio de Janeiro (Brasil)",alquiler,Apartamentos,199,6800,,,1197,71.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-copacabana-rio-de-janeiro-brasil,diciembre de 2026
+"Cosmos, Rio de Janeiro (Brasil)",alquiler,todos,38,925,795.0,1175.0,163,19.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-cosmos-rio-de-janeiro-brasil,diciembre de 2026
+"Cosmos, Rio de Janeiro (Brasil)",alquiler,Apartamentos,30,896,,,158,21.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-cosmos-rio-de-janeiro-brasil,diciembre de 2026
+"Cristal, Porto Alegre (Brasil)",alquiler,todos,59,2250,1500.0,3100.0,396,32.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-cristal-porto-alegre-brasil,diciembre de 2026
+"Cristal, Porto Alegre (Brasil)",alquiler,Apartamentos,49,1940,,,342,34.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-cristal-porto-alegre-brasil,diciembre de 2026
+"Cristo Redentor, Porto Alegre (Brasil)",alquiler,todos,47,3000,1995.0,3500.0,528,41.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-cristo-redentor-porto-alegre-brasil,diciembre de 2026
+"Cristo Redentor, Porto Alegre (Brasil)",alquiler,Apartamentos,36,3100,,,546,41.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-cristo-redentor-porto-alegre-brasil,diciembre de 2026
+"Cristo Rei, Curitiba (Brasil)",alquiler,todos,38,2700,2300.0,3338.0,475,50.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-cristo-rei-curitiba-brasil,diciembre de 2026
+"Cristo Rei, Curitiba (Brasil)",alquiler,Apartamentos,31,2800,,,493,47.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-cristo-rei-curitiba-brasil,diciembre de 2026
+"Curicica, Rio de Janeiro (Brasil)",alquiler,todos,61,1900,1500.0,2500.0,335,24.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-curicica-rio-de-janeiro-brasil,diciembre de 2026
+"Curicica, Rio de Janeiro (Brasil)",alquiler,Casas,36,2136,,,376,20.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-curicica-rio-de-janeiro-brasil,diciembre de 2026
+Curitiba (Brasil),alquiler,todos,1118,2900,2200.0,4800.0,511,49.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-curitiba-brasil,diciembre de 2026
+Curitiba (Brasil),alquiler,Apartamentos,700,2890,,,509,49.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-curitiba-brasil,diciembre de 2026
+Curitiba (Brasil),alquiler,Casas,208,5145,,,906,31.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-curitiba-brasil,diciembre de 2026
+Curitiba (Brasil),alquiler,Estudios y apartaestudios,163,2250,,,396,81.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-curitiba-brasil,diciembre de 2026
+Curitiba (Brasil),alquiler,Otros,47,3170,,,558,68.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-curitiba-brasil,diciembre de 2026
+"Dona Clara, Belo Horizonte (Brasil)",alquiler,todos,48,3800,2688.0,5725.0,669,40.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-dona-clara-belo-horizonte-brasil,diciembre de 2026
+"Engenho Novo, Rio de Janeiro (Brasil)",alquiler,todos,38,1715,1327.0,1988.0,302,23.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-engenho-novo-rio-de-janeiro-brasil,diciembre de 2026
+"Estoril, Belo Horizonte (Brasil)",alquiler,todos,58,3250,2610.0,4260.0,572,55.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-estoril-belo-horizonte-brasil,diciembre de 2026
+"Estoril, Belo Horizonte (Brasil)",alquiler,Apartamentos,45,3000,,,528,55.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-estoril-belo-horizonte-brasil,diciembre de 2026
+"Flamengo, Rio de Janeiro (Brasil)",alquiler,todos,45,5850,4200.0,8000.0,1030,80.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-flamengo-rio-de-janeiro-brasil,diciembre de 2026
+"Flamengo, Rio de Janeiro (Brasil)",alquiler,Apartamentos,40,6500,,,1145,76.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-flamengo-rio-de-janeiro-brasil,diciembre de 2026
+"Floresta, Porto Alegre (Brasil)",alquiler,todos,63,2100,1525.0,3300.0,370,35.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-floresta-porto-alegre-brasil,diciembre de 2026
+"Floresta, Porto Alegre (Brasil)",alquiler,Apartamentos,42,1859,,,327,35.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-floresta-porto-alegre-brasil,diciembre de 2026
+Florianópolis (Brasil),alquiler,todos,149,4900,3100.0,7900.0,863,64.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-florianopolis-brasil,diciembre de 2026
+Florianópolis (Brasil),alquiler,Apartamentos,80,4300,,,757,72.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-florianopolis-brasil,diciembre de 2026
+Florianópolis (Brasil),alquiler,Otros,50,3500,,,616,62.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-florianopolis-brasil,diciembre de 2026
+"Freguesia do Ó, São Paulo (Brasil)",alquiler,todos,110,1925,1593.0,2845.0,339,40.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-freguesia-do-o-sao-paulo-brasil,diciembre de 2026
+"Freguesia do Ó, São Paulo (Brasil)",alquiler,Apartamentos,78,1975,,,348,46.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-freguesia-do-o-sao-paulo-brasil,diciembre de 2026
+"Freguesia (jacarepaguá), Rio de Janeiro (Brasil)",alquiler,todos,80,3500,2308.0,5575.0,616,30.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-freguesia-jacarepagua-rio-de-janeiro-brasil,diciembre de 2026
+"Freguesia (jacarepaguá), Rio de Janeiro (Brasil)",alquiler,Apartamentos,49,2878,,,507,31.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-freguesia-jacarepagua-rio-de-janeiro-brasil,diciembre de 2026
+"Funcionários, Belo Horizonte (Brasil)",alquiler,todos,117,4500,3500.0,8000.0,792,60.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-funcionarios-belo-horizonte-brasil,diciembre de 2026
+"Funcionários, Belo Horizonte (Brasil)",alquiler,Apartamentos,80,4650,,,819,64.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-funcionarios-belo-horizonte-brasil,diciembre de 2026
+Goiânia (Brasil),alquiler,todos,124,3500,2475.0,5500.0,616,44.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-goiania-brasil,diciembre de 2026
+Goiânia (Brasil),alquiler,Apartamentos,84,3100,,,546,42.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-goiania-brasil,diciembre de 2026
+Goiânia (Brasil),alquiler,Otros,38,4000,,,704,96.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-goiania-brasil,diciembre de 2026
+Gravataí (Brasil),alquiler,todos,156,2475,1500.0,4900.0,436,33.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-gravatai-brasil,diciembre de 2026
+Gravataí (Brasil),alquiler,Apartamentos,33,1670,,,294,,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-gravatai-brasil,diciembre de 2026
+Gravataí (Brasil),alquiler,Casas,40,3100,,,546,,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-gravatai-brasil,diciembre de 2026
+Gravataí (Brasil),alquiler,Otros,83,2500,,,440,37.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-gravatai-brasil,diciembre de 2026
+"Guaratiba, Rio de Janeiro (Brasil)",alquiler,todos,103,1070,850.0,1700.0,188,19.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-guaratiba-rio-de-janeiro-brasil,diciembre de 2026
+"Guaratiba, Rio de Janeiro (Brasil)",alquiler,Apartamentos,66,965,,,170,20.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-guaratiba-rio-de-janeiro-brasil,diciembre de 2026
+"Guaratiba, Rio de Janeiro (Brasil)",alquiler,Casas,37,1900,,,335,18.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-guaratiba-rio-de-janeiro-brasil,diciembre de 2026
+"Gutierrez, Belo Horizonte (Brasil)",alquiler,todos,38,4800,3963.0,6375.0,845,50.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-gutierrez-belo-horizonte-brasil,diciembre de 2026
+"Gutierrez, Belo Horizonte (Brasil)",alquiler,Apartamentos,36,4700,,,828,50.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-gutierrez-belo-horizonte-brasil,diciembre de 2026
+"Higienópolis, São Paulo (Brasil)",alquiler,todos,113,5200,3640.0,11000.0,916,71.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-higienopolis-sao-paulo-brasil,diciembre de 2026
+"Higienópolis, São Paulo (Brasil)",alquiler,Apartamentos,95,5500,,,968,63.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-higienopolis-sao-paulo-brasil,diciembre de 2026
+"Hípica, Porto Alegre (Brasil)",alquiler,todos,36,3640,2543.0,5448.0,641,32.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-hipica-porto-alegre-brasil,diciembre de 2026
+"Hípica, Porto Alegre (Brasil)",alquiler,Casas,30,4325,,,761,31.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-hipica-porto-alegre-brasil,diciembre de 2026
+"Humaitá, Porto Alegre (Brasil)",alquiler,todos,59,1776,1330.0,2215.0,313,27.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-humaita-porto-alegre-brasil,diciembre de 2026
+"Humaitá, Porto Alegre (Brasil)",alquiler,Apartamentos,53,1750,,,308,28.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-humaita-porto-alegre-brasil,diciembre de 2026
+"Independência, Porto Alegre (Brasil)",alquiler,todos,59,3370,2692.0,4173.0,593,47.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-independencia-porto-alegre-brasil,diciembre de 2026
+"Independência, Porto Alegre (Brasil)",alquiler,Apartamentos,44,3500,,,616,42.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-independencia-porto-alegre-brasil,diciembre de 2026
+"Indianópolis, São Paulo (Brasil)",alquiler,todos,165,6000,3500.0,9500.0,1056,87.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-indianopolis-sao-paulo-brasil,diciembre de 2026
+"Indianópolis, São Paulo (Brasil)",alquiler,Apartamentos,123,6500,,,1145,83.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-indianopolis-sao-paulo-brasil,diciembre de 2026
+"Ipanema, Porto Alegre (Brasil)",alquiler,todos,51,4974,2560.0,6440.0,876,25.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-ipanema-porto-alegre-brasil,diciembre de 2026
+"Ipanema, Porto Alegre (Brasil)",alquiler,Casas,33,5400,,,951,23.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-ipanema-porto-alegre-brasil,diciembre de 2026
+"Ipanema, Rio de Janeiro (Brasil)",alquiler,todos,36,9450,8000.0,14625.0,1664,123.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-ipanema-rio-de-janeiro-brasil,diciembre de 2026
+"Ipanema, Rio de Janeiro (Brasil)",alquiler,Apartamentos,34,9900,,,1743,117.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-ipanema-rio-de-janeiro-brasil,diciembre de 2026
+"Ipiranga, São Paulo (Brasil)",alquiler,todos,179,3000,2315.0,4550.0,528,67.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-ipiranga-sao-paulo-brasil,diciembre de 2026
+"Ipiranga, São Paulo (Brasil)",alquiler,Apartamentos,115,3350,,,590,68.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-ipiranga-sao-paulo-brasil,diciembre de 2026
+"Ipiranga, São Paulo (Brasil)",alquiler,Estudios y apartaestudios,41,2350,,,414,80.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-ipiranga-sao-paulo-brasil,diciembre de 2026
+"Irajá, Rio de Janeiro (Brasil)",alquiler,todos,66,1590,1120.0,2300.0,280,27.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-iraja-rio-de-janeiro-brasil,diciembre de 2026
+"Irajá, Rio de Janeiro (Brasil)",alquiler,Apartamentos,49,1580,,,278,28.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-iraja-rio-de-janeiro-brasil,diciembre de 2026
+"Itaim Bibi, São Paulo (Brasil)",alquiler,todos,447,8000,5750.0,13105.0,1409,107.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-itaim-bibi-sao-paulo-brasil,diciembre de 2026
+"Itaim Bibi, São Paulo (Brasil)",alquiler,Apartamentos,413,8000,,,1409,103.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-itaim-bibi-sao-paulo-brasil,diciembre de 2026
+"Itaquera, São Paulo (Brasil)",alquiler,todos,146,1670,1308.0,2227.0,294,36.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-itaquera-sao-paulo-brasil,diciembre de 2026
+"Itaquera, São Paulo (Brasil)",alquiler,Apartamentos,112,1545,,,272,37.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-itaquera-sao-paulo-brasil,diciembre de 2026
+"Itaquera, São Paulo (Brasil)",alquiler,Casas,31,2600,,,458,24.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-itaquera-sao-paulo-brasil,diciembre de 2026
+"Jabaquara, São Paulo (Brasil)",alquiler,todos,82,2300,1650.0,3200.0,405,48.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jabaquara-sao-paulo-brasil,diciembre de 2026
+"Jabaquara, São Paulo (Brasil)",alquiler,Apartamentos,48,2300,,,405,56.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jabaquara-sao-paulo-brasil,diciembre de 2026
+"Jacarepaguá, Rio de Janeiro (Brasil)",alquiler,todos,237,2850,2120.0,4270.0,502,43.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jacarepagua-rio-de-janeiro-brasil,diciembre de 2026
+"Jacarepaguá, Rio de Janeiro (Brasil)",alquiler,Apartamentos,200,2788,,,491,45.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jacarepagua-rio-de-janeiro-brasil,diciembre de 2026
+"Jaguaré, São Paulo (Brasil)",alquiler,todos,56,2010,1638.0,3125.0,354,44.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jaguare-sao-paulo-brasil,diciembre de 2026
+"Jaguaré, São Paulo (Brasil)",alquiler,Apartamentos,43,2000,,,352,46.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jaguare-sao-paulo-brasil,diciembre de 2026
+Jaraguá do Sul (Brasil),alquiler,todos,242,3000,2250.0,5500.0,528,36.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jaragua-do-sul-brasil,diciembre de 2026
+Jaraguá do Sul (Brasil),alquiler,Apartamentos,81,2500,,,440,34.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jaragua-do-sul-brasil,diciembre de 2026
+Jaraguá do Sul (Brasil),alquiler,Otros,133,3200,,,563,41.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jaragua-do-sul-brasil,diciembre de 2026
+"Jardim América, São Paulo (Brasil)",alquiler,todos,31,16500,11250.0,34500.0,2905,110.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-america-sao-paulo-brasil,diciembre de 2026
+"Jardim Anália Franco, São Paulo (Brasil)",alquiler,todos,79,4100,2925.0,6500.0,722,56.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-analia-franco-sao-paulo-brasil,diciembre de 2026
+"Jardim Anália Franco, São Paulo (Brasil)",alquiler,Apartamentos,62,4100,,,722,61.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-analia-franco-sao-paulo-brasil,diciembre de 2026
+"Jardim Botânico, Brasília (Brasil)",alquiler,todos,32,5000,4800.0,7225.0,880,31.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-botanico-brasilia-brasil,diciembre de 2026
+"Jardim Botânico, Porto Alegre (Brasil)",alquiler,todos,62,2975,2415.0,4013.0,524,51.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-botanico-porto-alegre-brasil,diciembre de 2026
+"Jardim Botânico, Porto Alegre (Brasil)",alquiler,Apartamentos,52,2975,,,524,49.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-botanico-porto-alegre-brasil,diciembre de 2026
+"Jardim Carvalho, Porto Alegre (Brasil)",alquiler,todos,46,2290,2100.0,2780.0,403,36.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-carvalho-porto-alegre-brasil,diciembre de 2026
+"Jardim Carvalho, Porto Alegre (Brasil)",alquiler,Apartamentos,37,2280,,,401,38.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-carvalho-porto-alegre-brasil,diciembre de 2026
+"Jardim das Acacias, São Paulo (Brasil)",alquiler,todos,71,6500,3215.0,13868.0,1145,112.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-das-acacias-sao-paulo-brasil,diciembre de 2026
+"Jardim das Acacias, São Paulo (Brasil)",alquiler,Apartamentos,54,8700,,,1532,115.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-das-acacias-sao-paulo-brasil,diciembre de 2026
+"Jardim do Salso, Porto Alegre (Brasil)",alquiler,todos,41,2816,2456.0,3600.0,496,50.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-do-salso-porto-alegre-brasil,diciembre de 2026
+"Jardim do Salso, Porto Alegre (Brasil)",alquiler,Apartamentos,33,2990,,,526,48.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-do-salso-porto-alegre-brasil,diciembre de 2026
+"Jardim Ester Yolanda, São Paulo (Brasil)",alquiler,todos,33,2459,2100.0,4109.0,433,46.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-ester-yolanda-sao-paulo-brasil,diciembre de 2026
+"Jardim Íris, São Paulo (Brasil)",alquiler,todos,39,2320,2000.0,2700.0,409,47.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-iris-sao-paulo-brasil,diciembre de 2026
+"Jardim Íris, São Paulo (Brasil)",alquiler,Apartamentos,37,2300,,,405,47.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-iris-sao-paulo-brasil,diciembre de 2026
+"Jardim Itu, Porto Alegre (Brasil)",alquiler,todos,56,3600,1916.0,6094.0,634,34.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-itu-porto-alegre-brasil,diciembre de 2026
+"Jardim Itu, Porto Alegre (Brasil)",alquiler,Apartamentos,38,2210,,,389,34.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-itu-porto-alegre-brasil,diciembre de 2026
+"Jardim Lindóia, Porto Alegre (Brasil)",alquiler,todos,30,4510,3350.0,7675.0,794,42.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-lindoia-porto-alegre-brasil,diciembre de 2026
+"Jardim Marajoara, São Paulo (Brasil)",alquiler,todos,74,2710,2196.0,3970.0,477,46.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-marajoara-sao-paulo-brasil,diciembre de 2026
+"Jardim Marajoara, São Paulo (Brasil)",alquiler,Apartamentos,58,2680,,,472,48.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-marajoara-sao-paulo-brasil,diciembre de 2026
+"Jardim Paulista, São Paulo (Brasil)",alquiler,todos,459,6600,3763.0,12000.0,1162,83.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-paulista-sao-paulo-brasil,diciembre de 2026
+"Jardim Paulista, São Paulo (Brasil)",alquiler,Apartamentos,409,6800,,,1197,82.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-paulista-sao-paulo-brasil,diciembre de 2026
+"Jardim São Luís, São Paulo (Brasil)",alquiler,todos,44,1900,1698.0,2225.0,335,49.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-sao-luis-sao-paulo-brasil,diciembre de 2026
+"Jardim São Luís, São Paulo (Brasil)",alquiler,Apartamentos,38,1855,,,327,50.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-sao-luis-sao-paulo-brasil,diciembre de 2026
+"Jardim São Paulo(Zona Norte), São Paulo (Brasil)",alquiler,todos,32,3300,3100.0,4500.0,581,68.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardim-sao-paulo-zona-norte-sao-paulo-brasil,diciembre de 2026
+"Jardins, São Paulo (Brasil)",alquiler,todos,67,10500,4750.0,17650.0,1849,110.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardins-sao-paulo-brasil,diciembre de 2026
+"Jardins, São Paulo (Brasil)",alquiler,Apartamentos,47,12000,,,2113,124.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-jardins-sao-paulo-brasil,diciembre de 2026
+"Lapa, São Paulo (Brasil)",alquiler,todos,39,3000,2355.0,5600.0,528,64.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-lapa-sao-paulo-brasil,diciembre de 2026
+"Lapa, São Paulo (Brasil)",alquiler,Apartamentos,31,3000,,,528,64.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-lapa-sao-paulo-brasil,diciembre de 2026
+"Laranjeiras, Rio de Janeiro (Brasil)",alquiler,todos,30,5000,3225.0,7368.0,880,58.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-laranjeiras-rio-de-janeiro-brasil,diciembre de 2026
+"Leblon, Rio de Janeiro (Brasil)",alquiler,todos,40,8552,7425.0,13952.0,1506,118.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-leblon-rio-de-janeiro-brasil,diciembre de 2026
+"Leblon, Rio de Janeiro (Brasil)",alquiler,Apartamentos,40,8552,,,1506,118.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-leblon-rio-de-janeiro-brasil,diciembre de 2026
+"Liberdade, São Paulo (Brasil)",alquiler,todos,127,2290,1764.0,3000.0,403,58.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-liberdade-sao-paulo-brasil,diciembre de 2026
+"Liberdade, São Paulo (Brasil)",alquiler,Apartamentos,88,2375,,,418,49.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-liberdade-sao-paulo-brasil,diciembre de 2026
+"Liberdade, São Paulo (Brasil)",alquiler,Estudios y apartaestudios,35,2060,,,363,79.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-liberdade-sao-paulo-brasil,diciembre de 2026
+"Lourdes, Belo Horizonte (Brasil)",alquiler,todos,143,5800,4010.0,9650.0,1021,71.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-lourdes-belo-horizonte-brasil,diciembre de 2026
+"Lourdes, Belo Horizonte (Brasil)",alquiler,Apartamentos,107,5700,,,1004,73.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-lourdes-belo-horizonte-brasil,diciembre de 2026
+"Madureira, Rio de Janeiro (Brasil)",alquiler,todos,45,1280,1100.0,1789.0,225,23.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-madureira-rio-de-janeiro-brasil,diciembre de 2026
+"Madureira, Rio de Janeiro (Brasil)",alquiler,Apartamentos,32,1218,,,214,23.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-madureira-rio-de-janeiro-brasil,diciembre de 2026
+"Maracanã, Rio de Janeiro (Brasil)",alquiler,todos,42,4095,3000.0,4775.0,721,38.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-maracana-rio-de-janeiro-brasil,diciembre de 2026
+"Maracanã, Rio de Janeiro (Brasil)",alquiler,Apartamentos,35,4000,,,704,41.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-maracana-rio-de-janeiro-brasil,diciembre de 2026
+"Marechal Rondon, Canoas (Brasil)",alquiler,todos,39,2700,1550.0,3300.0,475,45.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-marechal-rondon-canoas-brasil,diciembre de 2026
+"Medianeira, Porto Alegre (Brasil)",alquiler,todos,31,2496,2056.0,4025.0,439,28.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-medianeira-porto-alegre-brasil,diciembre de 2026
+"Méier, Rio de Janeiro (Brasil)",alquiler,todos,76,2000,1538.0,2838.0,352,25.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-meier-rio-de-janeiro-brasil,diciembre de 2026
+"Méier, Rio de Janeiro (Brasil)",alquiler,Apartamentos,58,2000,,,352,25.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-meier-rio-de-janeiro-brasil,diciembre de 2026
+"Menino Deus, Porto Alegre (Brasil)",alquiler,todos,91,3000,2120.0,4406.0,528,40.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-menino-deus-porto-alegre-brasil,diciembre de 2026
+"Menino Deus, Porto Alegre (Brasil)",alquiler,Apartamentos,63,2710,,,477,45.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-menino-deus-porto-alegre-brasil,diciembre de 2026
+"Mirandópolis, São Paulo (Brasil)",alquiler,todos,35,3299,2350.0,5000.0,581,61.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-mirandopolis-sao-paulo-brasil,diciembre de 2026
+"Moema, São Paulo (Brasil)",alquiler,todos,416,5500,3715.0,10225.0,968,95.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-moema-sao-paulo-brasil,diciembre de 2026
+"Moema, São Paulo (Brasil)",alquiler,Apartamentos,324,6000,,,1056,90.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-moema-sao-paulo-brasil,diciembre de 2026
+"Moema, São Paulo (Brasil)",alquiler,Estudios y apartaestudios,68,3225,,,568,121.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-moema-sao-paulo-brasil,diciembre de 2026
+"Moinhos de Vento, Porto Alegre (Brasil)",alquiler,todos,57,4920,3200.0,10500.0,866,60.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-moinhos-de-vento-porto-alegre-brasil,diciembre de 2026
+"Moinhos de Vento, Porto Alegre (Brasil)",alquiler,Apartamentos,47,5000,,,880,56.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-moinhos-de-vento-porto-alegre-brasil,diciembre de 2026
+"Mont Serrat, Porto Alegre (Brasil)",alquiler,todos,59,3550,2975.0,4376.0,625,52.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-mont-serrat-porto-alegre-brasil,diciembre de 2026
+"Mont Serrat, Porto Alegre (Brasil)",alquiler,Apartamentos,49,3690,,,650,49.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-mont-serrat-porto-alegre-brasil,diciembre de 2026
+"Mooca, São Paulo (Brasil)",alquiler,todos,287,2700,2110.0,4160.0,475,55.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-mooca-sao-paulo-brasil,diciembre de 2026
+"Mooca, São Paulo (Brasil)",alquiler,Apartamentos,224,2650,,,467,56.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-mooca-sao-paulo-brasil,diciembre de 2026
+"Morro Santana, Porto Alegre (Brasil)",alquiler,todos,32,1565,1264.0,2725.0,276,29.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-morro-santana-porto-alegre-brasil,diciembre de 2026
+"Morumbi, São Paulo (Brasil)",alquiler,todos,136,3500,2280.0,7050.0,616,45.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-morumbi-sao-paulo-brasil,diciembre de 2026
+"Morumbi, São Paulo (Brasil)",alquiler,Apartamentos,106,3195,,,563,47.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-morumbi-sao-paulo-brasil,diciembre de 2026
+"Nonoai, Porto Alegre (Brasil)",alquiler,todos,51,2400,1313.0,4538.0,423,28.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-nonoai-porto-alegre-brasil,diciembre de 2026
+"Nonoai, Porto Alegre (Brasil)",alquiler,Apartamentos,37,1995,,,351,29.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-nonoai-porto-alegre-brasil,diciembre de 2026
+Novo Hamburgo (Brasil),alquiler,todos,183,2950,1900.0,4500.0,519,35.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-novo-hamburgo-brasil,diciembre de 2026
+Novo Hamburgo (Brasil),alquiler,Apartamentos,76,2200,,,387,36.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-novo-hamburgo-brasil,diciembre de 2026
+Novo Hamburgo (Brasil),alquiler,Otros,95,3500,,,616,35.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-novo-hamburgo-brasil,diciembre de 2026
+"Olaria, Rio de Janeiro (Brasil)",alquiler,todos,43,1500,1240.0,2095.0,264,26.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-olaria-rio-de-janeiro-brasil,diciembre de 2026
+"Ouro Preto, Belo Horizonte (Brasil)",alquiler,todos,53,3220,2800.0,4200.0,567,43.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-ouro-preto-belo-horizonte-brasil,diciembre de 2026
+"Ouro Preto, Belo Horizonte (Brasil)",alquiler,Apartamentos,37,3200,,,563,48.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-ouro-preto-belo-horizonte-brasil,diciembre de 2026
+"Padre Eustáquio, Belo Horizonte (Brasil)",alquiler,todos,43,2850,2420.0,3840.0,502,32.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-padre-eustaquio-belo-horizonte-brasil,diciembre de 2026
+"Palmeiras, Belo Horizonte (Brasil)",alquiler,todos,49,3000,2600.0,3700.0,528,44.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-palmeiras-belo-horizonte-brasil,diciembre de 2026
+"Palmeiras, Belo Horizonte (Brasil)",alquiler,Apartamentos,47,2999,,,528,44.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-palmeiras-belo-horizonte-brasil,diciembre de 2026
+"Panamby, São Paulo (Brasil)",alquiler,todos,115,3940,2450.0,7000.0,694,53.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-panamby-sao-paulo-brasil,diciembre de 2026
+"Panamby, São Paulo (Brasil)",alquiler,Apartamentos,103,3940,,,694,53.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-panamby-sao-paulo-brasil,diciembre de 2026
+"Paraíso do Morumbi, São Paulo (Brasil)",alquiler,todos,31,8172,5000.0,13750.0,1439,53.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-paraiso-do-morumbi-sao-paulo-brasil,diciembre de 2026
+"Paraíso, São Paulo (Brasil)",alquiler,todos,184,5200,3388.0,8500.0,916,74.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-paraiso-sao-paulo-brasil,diciembre de 2026
+"Paraíso, São Paulo (Brasil)",alquiler,Apartamentos,159,5500,,,968,67.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-paraiso-sao-paulo-brasil,diciembre de 2026
+"Parque Campolim, Sorocaba (Brasil)",alquiler,todos,30,2995,2223.0,4425.0,527,,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-parque-campolim-sorocaba-brasil,diciembre de 2026
+"Partenon, Porto Alegre (Brasil)",alquiler,todos,121,2450,1800.0,3290.0,431,40.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-partenon-porto-alegre-brasil,diciembre de 2026
+"Partenon, Porto Alegre (Brasil)",alquiler,Apartamentos,74,2400,,,423,41.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-partenon-porto-alegre-brasil,diciembre de 2026
+"Passo D’areia, Porto Alegre (Brasil)",alquiler,todos,71,3100,2250.0,4156.0,546,53.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-passo-d-areia-porto-alegre-brasil,diciembre de 2026
+"Passo D’areia, Porto Alegre (Brasil)",alquiler,Apartamentos,55,2950,,,519,51.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-passo-d-areia-porto-alegre-brasil,diciembre de 2026
+"Passo da Areia, Porto Alegre (Brasil)",alquiler,todos,47,3300,2375.0,4500.0,581,45.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-passo-da-areia-porto-alegre-brasil,diciembre de 2026
+"Passo da Areia, Porto Alegre (Brasil)",alquiler,Apartamentos,41,3100,,,546,45.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-passo-da-areia-porto-alegre-brasil,diciembre de 2026
+Passo Fundo (Brasil),alquiler,todos,180,2595,1645.0,4500.0,457,36.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-passo-fundo-brasil,diciembre de 2026
+Passo Fundo (Brasil),alquiler,Apartamentos,82,2300,,,405,34.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-passo-fundo-brasil,diciembre de 2026
+Passo Fundo (Brasil),alquiler,Otros,87,2500,,,440,42.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-passo-fundo-brasil,diciembre de 2026
+"Pechincha, Rio de Janeiro (Brasil)",alquiler,todos,82,2725,1604.0,4036.0,480,28.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-pechincha-rio-de-janeiro-brasil,diciembre de 2026
+"Pechincha, Rio de Janeiro (Brasil)",alquiler,Apartamentos,58,2100,,,370,30.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-pechincha-rio-de-janeiro-brasil,diciembre de 2026
+Pelotas (Brasil),alquiler,todos,204,1925,1200.0,3362.0,339,27.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-pelotas-brasil,diciembre de 2026
+Pelotas (Brasil),alquiler,Apartamentos,111,1650,,,291,28.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-pelotas-brasil,diciembre de 2026
+Pelotas (Brasil),alquiler,Casas,32,4100,,,722,21.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-pelotas-brasil,diciembre de 2026
+Pelotas (Brasil),alquiler,Otros,61,2400,,,423,38.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-pelotas-brasil,diciembre de 2026
+"Penha de França, São Paulo (Brasil)",alquiler,todos,90,2000,1700.0,2745.0,352,42.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-penha-de-franca-sao-paulo-brasil,diciembre de 2026
+"Penha de França, São Paulo (Brasil)",alquiler,Apartamentos,64,2000,,,352,43.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-penha-de-franca-sao-paulo-brasil,diciembre de 2026
+"Perdizes, São Paulo (Brasil)",alquiler,todos,311,4500,2800.0,7000.0,792,80.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-perdizes-sao-paulo-brasil,diciembre de 2026
+"Perdizes, São Paulo (Brasil)",alquiler,Apartamentos,229,4840,,,852,75.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-perdizes-sao-paulo-brasil,diciembre de 2026
+"Perdizes, São Paulo (Brasil)",alquiler,Estudios y apartaestudios,54,2600,,,458,98.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-perdizes-sao-paulo-brasil,diciembre de 2026
+"Petrópolis, Porto Alegre (Brasil)",alquiler,todos,221,3800,3000.0,5500.0,669,50.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-petropolis-porto-alegre-brasil,diciembre de 2026
+"Petrópolis, Porto Alegre (Brasil)",alquiler,Apartamentos,199,3800,,,669,50.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-petropolis-porto-alegre-brasil,diciembre de 2026
+"Piedade, Rio de Janeiro (Brasil)",alquiler,todos,43,1270,1100.0,1750.0,224,24.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-piedade-rio-de-janeiro-brasil,diciembre de 2026
+"Pinheiros, São Paulo (Brasil)",alquiler,todos,694,4700,3350.0,7500.0,828,109.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-pinheiros-sao-paulo-brasil,diciembre de 2026
+"Pinheiros, São Paulo (Brasil)",alquiler,Apartamentos,526,5350,,,942,106.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-pinheiros-sao-paulo-brasil,diciembre de 2026
+"Pinheiros, São Paulo (Brasil)",alquiler,Estudios y apartaestudios,147,3200,,,563,117.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-pinheiros-sao-paulo-brasil,diciembre de 2026
+"Piqueri, São Paulo (Brasil)",alquiler,todos,40,2010,1480.0,2500.0,354,40.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-piqueri-sao-paulo-brasil,diciembre de 2026
+"Planalto Paulista, São Paulo (Brasil)",alquiler,todos,67,5100,2900.0,10399.0,898,65.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-planalto-paulista-sao-paulo-brasil,diciembre de 2026
+"Planalto Paulista, São Paulo (Brasil)",alquiler,Apartamentos,38,4420,,,778,75.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-planalto-paulista-sao-paulo-brasil,diciembre de 2026
+"Pompeia, São Paulo (Brasil)",alquiler,todos,123,3500,2926.0,5315.0,616,77.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-pompeia-sao-paulo-brasil,diciembre de 2026
+"Pompeia, São Paulo (Brasil)",alquiler,Apartamentos,92,3690,,,650,71.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-pompeia-sao-paulo-brasil,diciembre de 2026
+"Portão, Curitiba (Brasil)",alquiler,todos,38,2500,2023.0,3100.0,440,52.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-portao-curitiba-brasil,diciembre de 2026
+Porto Alegre (Brasil),alquiler,todos,3661,2660,1700.0,4000.0,468,37.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),alquiler,Apartamentos,2642,2450,,,431,38.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),alquiler,Casas,649,5000,,,880,24.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),alquiler,Estudios y apartaestudios,319,2390,,,421,72.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),alquiler,Otros,51,1600,,,282,26.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-porto-alegre-brasil,diciembre de 2026
+"Real Parque, São Paulo (Brasil)",alquiler,todos,44,8935,4025.0,15000.0,1573,49.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-real-parque-sao-paulo-brasil,diciembre de 2026
+"Real Parque, São Paulo (Brasil)",alquiler,Apartamentos,40,9000,,,1585,44.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-real-parque-sao-paulo-brasil,diciembre de 2026
+"Rebouças, Curitiba (Brasil)",alquiler,todos,30,2685,2085.0,3464.0,473,,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-reboucas-curitiba-brasil,diciembre de 2026
+"Recreio dos Bandeirantes, Rio de Janeiro (Brasil)",alquiler,todos,529,4500,3400.0,7800.0,792,44.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-recreio-dos-bandeirantes-rio-de-janeiro-brasil,diciembre de 2026
+"Recreio dos Bandeirantes, Rio de Janeiro (Brasil)",alquiler,Apartamentos,413,4350,,,766,45.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-recreio-dos-bandeirantes-rio-de-janeiro-brasil,diciembre de 2026
+"Recreio dos Bandeirantes, Rio de Janeiro (Brasil)",alquiler,Casas,95,9750,,,1717,34.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-recreio-dos-bandeirantes-rio-de-janeiro-brasil,diciembre de 2026
+"República, São Paulo (Brasil)",alquiler,todos,62,2495,1982.0,3288.0,439,60.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-republica-sao-paulo-brasil,diciembre de 2026
+"República, São Paulo (Brasil)",alquiler,Apartamentos,31,3000,,,528,62.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-republica-sao-paulo-brasil,diciembre de 2026
+"Rio Branco, Porto Alegre (Brasil)",alquiler,todos,81,3900,2895.0,5500.0,687,59.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-rio-branco-porto-alegre-brasil,diciembre de 2026
+"Rio Branco, Porto Alegre (Brasil)",alquiler,Apartamentos,69,3990,,,703,56.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-rio-branco-porto-alegre-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),alquiler,todos,4634,2700,1520.0,4990.0,475,32.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),alquiler,Apartamentos,3361,2600,,,458,37.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),alquiler,Casas,1033,3000,,,528,21.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),alquiler,Estudios y apartaestudios,204,2000,,,352,62.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),alquiler,Otros,36,3600,,,634,60.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+"Rubem Berta, Porto Alegre (Brasil)",alquiler,todos,94,1300,1050.0,1517.0,229,27.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-rubem-berta-porto-alegre-brasil,diciembre de 2026
+"Rubem Berta, Porto Alegre (Brasil)",alquiler,Apartamentos,85,1290,,,227,27.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-rubem-berta-porto-alegre-brasil,diciembre de 2026
+"Sacomã, São Paulo (Brasil)",alquiler,todos,49,1768,1450.0,2500.0,311,42.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sacoma-sao-paulo-brasil,diciembre de 2026
+"Sacomã, São Paulo (Brasil)",alquiler,Apartamentos,32,1719,,,303,45.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sacoma-sao-paulo-brasil,diciembre de 2026
+"Sagrada Família, Belo Horizonte (Brasil)",alquiler,todos,41,3199,2600.0,4200.0,563,35.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sagrada-familia-belo-horizonte-brasil,diciembre de 2026
+"Santa Cecília, São Paulo (Brasil)",alquiler,todos,130,3070,2200.0,4388.0,541,64.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santa-cecilia-sao-paulo-brasil,diciembre de 2026
+"Santa Cecília, São Paulo (Brasil)",alquiler,Apartamentos,82,3505,,,617,59.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santa-cecilia-sao-paulo-brasil,diciembre de 2026
+"Santa Cecília, São Paulo (Brasil)",alquiler,Estudios y apartaestudios,48,2085,,,367,78.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santa-cecilia-sao-paulo-brasil,diciembre de 2026
+"Santa Cruz, Rio de Janeiro (Brasil)",alquiler,todos,86,910,800.0,1115.0,160,19.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santa-cruz-rio-de-janeiro-brasil,diciembre de 2026
+"Santa Cruz, Rio de Janeiro (Brasil)",alquiler,Apartamentos,69,890,,,157,19.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santa-cruz-rio-de-janeiro-brasil,diciembre de 2026
+"Santa Efigênia, Belo Horizonte (Brasil)",alquiler,todos,45,3500,2460.0,4500.0,616,40.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santa-efigenia-belo-horizonte-brasil,diciembre de 2026
+"Santa Lúcia, Belo Horizonte (Brasil)",alquiler,todos,42,7515,3713.0,13162.0,1323,37.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santa-lucia-belo-horizonte-brasil,diciembre de 2026
+"Santa Tereza, Porto Alegre (Brasil)",alquiler,todos,38,2875,1405.0,5081.0,506,25.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santa-tereza-porto-alegre-brasil,diciembre de 2026
+"Santana, Porto Alegre (Brasil)",alquiler,todos,56,2675,1995.0,3358.0,471,36.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santana-porto-alegre-brasil,diciembre de 2026
+"Santana, Porto Alegre (Brasil)",alquiler,Apartamentos,53,2500,,,440,36.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santana-porto-alegre-brasil,diciembre de 2026
+"Santana, São Paulo (Brasil)",alquiler,todos,208,2695,2123.0,4170.0,475,48.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santana-sao-paulo-brasil,diciembre de 2026
+"Santana, São Paulo (Brasil)",alquiler,Apartamentos,156,2695,,,475,49.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santana-sao-paulo-brasil,diciembre de 2026
+"Santo Agostinho, Belo Horizonte (Brasil)",alquiler,todos,42,6635,4643.0,11375.0,1168,66.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santo-agostinho-belo-horizonte-brasil,diciembre de 2026
+"Santo Agostinho, Belo Horizonte (Brasil)",alquiler,Apartamentos,36,6635,,,1168,68.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santo-agostinho-belo-horizonte-brasil,diciembre de 2026
+"Santo Amaro, São Paulo (Brasil)",alquiler,todos,222,3590,2600.0,7075.0,632,76.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santo-amaro-sao-paulo-brasil,diciembre de 2026
+"Santo Amaro, São Paulo (Brasil)",alquiler,Apartamentos,151,4499,,,792,77.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santo-amaro-sao-paulo-brasil,diciembre de 2026
+"Santo Amaro, São Paulo (Brasil)",alquiler,Estudios y apartaestudios,40,2435,,,429,87.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santo-amaro-sao-paulo-brasil,diciembre de 2026
+Santo André (Brasil),alquiler,todos,133,3630,2600.0,12000.0,639,46.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santo-andre-brasil,diciembre de 2026
+Santo André (Brasil),alquiler,Apartamentos,73,2800,,,493,46.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santo-andre-brasil,diciembre de 2026
+Santo André (Brasil),alquiler,Otros,57,14000,,,2465,45.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santo-andre-brasil,diciembre de 2026
+"Santo Antônio, Belo Horizonte (Brasil)",alquiler,todos,53,4700,3400.0,5800.0,828,37.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santo-antonio-belo-horizonte-brasil,diciembre de 2026
+"Santo Antônio, Belo Horizonte (Brasil)",alquiler,Apartamentos,47,4700,,,828,38.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santo-antonio-belo-horizonte-brasil,diciembre de 2026
+"Santo Antônio, Porto Alegre (Brasil)",alquiler,todos,30,2450,1554.0,3350.0,431,36.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-santo-antonio-porto-alegre-brasil,diciembre de 2026
+"São Cristóvão, Rio de Janeiro (Brasil)",alquiler,todos,30,2455,1858.0,3467.0,432,48.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sao-cristovao-rio-de-janeiro-brasil,diciembre de 2026
+"São Geraldo, Porto Alegre (Brasil)",alquiler,todos,56,2630,1508.0,4660.0,463,32.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sao-geraldo-porto-alegre-brasil,diciembre de 2026
+"São Geraldo, Porto Alegre (Brasil)",alquiler,Apartamentos,35,2130,,,375,37.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sao-geraldo-porto-alegre-brasil,diciembre de 2026
+"São João, Porto Alegre (Brasil)",alquiler,todos,65,3190,2290.0,4500.0,562,40.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sao-joao-porto-alegre-brasil,diciembre de 2026
+"São João, Porto Alegre (Brasil)",alquiler,Apartamentos,55,3000,,,528,44.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sao-joao-porto-alegre-brasil,diciembre de 2026
+São Leopoldo (Brasil),alquiler,todos,151,2500,1300.0,4064.0,440,29.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sao-leopoldo-brasil,diciembre de 2026
+São Leopoldo (Brasil),alquiler,Apartamentos,45,1670,,,294,23.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sao-leopoldo-brasil,diciembre de 2026
+São Leopoldo (Brasil),alquiler,Otros,88,2625,,,462,36.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sao-leopoldo-brasil,diciembre de 2026
+São Paulo (Brasil),alquiler,todos,16827,3200,2178.0,5750.0,563,59.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),alquiler,Apartamentos,11817,3350,,,590,62.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),alquiler,Casas,2807,3700,,,651,30.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),alquiler,Estudios y apartaestudios,1900,2600,,,458,95.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),alquiler,Otros,303,4000,,,704,52.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sao-paulo-brasil,diciembre de 2026
+"Sapopemba, São Paulo (Brasil)",alquiler,todos,35,1500,1290.0,2025.0,264,34.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sapopemba-sao-paulo-brasil,diciembre de 2026
+"Sarandi, Porto Alegre (Brasil)",alquiler,todos,120,1800,1200.0,3004.0,317,26.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sarandi-porto-alegre-brasil,diciembre de 2026
+"Sarandi, Porto Alegre (Brasil)",alquiler,Apartamentos,80,1700,,,299,29.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sarandi-porto-alegre-brasil,diciembre de 2026
+"Sarandi, Porto Alegre (Brasil)",alquiler,Casas,38,3625,,,638,21.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sarandi-porto-alegre-brasil,diciembre de 2026
+"Saúde, São Paulo (Brasil)",alquiler,todos,86,3000,2400.0,4961.0,528,52.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-saude-sao-paulo-brasil,diciembre de 2026
+"Saúde, São Paulo (Brasil)",alquiler,Apartamentos,50,3000,,,528,63.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-saude-sao-paulo-brasil,diciembre de 2026
+"Savassi, Belo Horizonte (Brasil)",alquiler,todos,43,5250,3895.0,6950.0,924,72.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-savassi-belo-horizonte-brasil,diciembre de 2026
+"Savassi, Belo Horizonte (Brasil)",alquiler,Apartamentos,34,4900,,,863,70.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-savassi-belo-horizonte-brasil,diciembre de 2026
+"Serra, Belo Horizonte (Brasil)",alquiler,todos,50,4390,3403.0,7993.0,773,40.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-serra-belo-horizonte-brasil,diciembre de 2026
+"Serra, Belo Horizonte (Brasil)",alquiler,Apartamentos,34,4045,,,712,40.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-serra-belo-horizonte-brasil,diciembre de 2026
+"Setor Bueno, Goiânia (Brasil)",alquiler,todos,35,3800,2800.0,5500.0,669,57.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-setor-bueno-goiania-brasil,diciembre de 2026
+"Sion, Belo Horizonte (Brasil)",alquiler,todos,42,5000,3619.0,7375.0,880,42.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sion-belo-horizonte-brasil,diciembre de 2026
+"Sion, Belo Horizonte (Brasil)",alquiler,Apartamentos,40,5000,,,880,42.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sion-belo-horizonte-brasil,diciembre de 2026
+"Socorro, São Paulo (Brasil)",alquiler,todos,40,2100,1763.0,2413.0,370,52.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-socorro-sao-paulo-brasil,diciembre de 2026
+"Socorro, São Paulo (Brasil)",alquiler,Apartamentos,35,2100,,,370,54.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-socorro-sao-paulo-brasil,diciembre de 2026
+"Sumaré, São Paulo (Brasil)",alquiler,todos,58,7975,3880.0,15000.0,1404,48.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sumare-sao-paulo-brasil,diciembre de 2026
+"Sumaré, São Paulo (Brasil)",alquiler,Apartamentos,31,4356,,,767,,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sumare-sao-paulo-brasil,diciembre de 2026
+"Sumarezinho, São Paulo (Brasil)",alquiler,todos,45,3900,3069.0,6977.0,687,86.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sumarezinho-sao-paulo-brasil,diciembre de 2026
+"Sumarezinho, São Paulo (Brasil)",alquiler,Apartamentos,34,4345,,,765,86.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-sumarezinho-sao-paulo-brasil,diciembre de 2026
+"Taquara, Rio de Janeiro (Brasil)",alquiler,todos,221,2000,1500.0,3130.0,352,28.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-taquara-rio-de-janeiro-brasil,diciembre de 2026
+"Taquara, Rio de Janeiro (Brasil)",alquiler,Apartamentos,143,1700,,,299,31.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-taquara-rio-de-janeiro-brasil,diciembre de 2026
+"Taquara, Rio de Janeiro (Brasil)",alquiler,Casas,71,3990,,,703,20.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-taquara-rio-de-janeiro-brasil,diciembre de 2026
+"Tatuapé, São Paulo (Brasil)",alquiler,todos,324,3055,2400.0,5025.0,538,57.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-tatuape-sao-paulo-brasil,diciembre de 2026
+"Tatuapé, São Paulo (Brasil)",alquiler,Apartamentos,251,3300,,,581,58.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-tatuape-sao-paulo-brasil,diciembre de 2026
+"Tatuapé, São Paulo (Brasil)",alquiler,Casas,30,5217,,,919,33.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-tatuape-sao-paulo-brasil,diciembre de 2026
+"Tatuapé, São Paulo (Brasil)",alquiler,Estudios y apartaestudios,41,2270,,,400,81.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-tatuape-sao-paulo-brasil,diciembre de 2026
+"Teresópolis, Porto Alegre (Brasil)",alquiler,todos,53,2600,1900.0,3850.0,458,34.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-teresopolis-porto-alegre-brasil,diciembre de 2026
+"Tijuca, Rio de Janeiro (Brasil)",alquiler,todos,110,3945,2800.0,5208.0,695,39.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-tijuca-rio-de-janeiro-brasil,diciembre de 2026
+"Tijuca, Rio de Janeiro (Brasil)",alquiler,Apartamentos,91,3830,,,674,41.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-tijuca-rio-de-janeiro-brasil,diciembre de 2026
+"Todos Os Santos, Rio de Janeiro (Brasil)",alquiler,todos,36,2350,1864.0,3015.0,414,28.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-todos-os-santos-rio-de-janeiro-brasil,diciembre de 2026
+"Três Figueiras, Porto Alegre (Brasil)",alquiler,todos,34,7425,4429.0,14875.0,1307,75.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-tres-figueiras-porto-alegre-brasil,diciembre de 2026
+"Tristeza, Porto Alegre (Brasil)",alquiler,todos,66,3510,2878.0,5975.0,618,32.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-tristeza-porto-alegre-brasil,diciembre de 2026
+"Tristeza, Porto Alegre (Brasil)",alquiler,Apartamentos,32,2939,,,518,38.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-tristeza-porto-alegre-brasil,diciembre de 2026
+"Tristeza, Porto Alegre (Brasil)",alquiler,Casas,32,6130,,,1079,29.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-tristeza-porto-alegre-brasil,diciembre de 2026
+"Tucuruvi, São Paulo (Brasil)",alquiler,todos,51,3260,1915.0,7500.0,574,50.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-tucuruvi-sao-paulo-brasil,diciembre de 2026
+"Tucuruvi, São Paulo (Brasil)",alquiler,Apartamentos,36,3000,,,528,57.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-tucuruvi-sao-paulo-brasil,diciembre de 2026
+"Vargem Grande, Rio de Janeiro (Brasil)",alquiler,todos,110,3018,1980.0,5538.0,531,26.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vargem-grande-rio-de-janeiro-brasil,diciembre de 2026
+"Vargem Grande, Rio de Janeiro (Brasil)",alquiler,Apartamentos,33,1820,,,320,36.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vargem-grande-rio-de-janeiro-brasil,diciembre de 2026
+"Vargem Grande, Rio de Janeiro (Brasil)",alquiler,Casas,74,4440,,,782,23.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vargem-grande-rio-de-janeiro-brasil,diciembre de 2026
+"Vargem Pequena, Rio de Janeiro (Brasil)",alquiler,todos,94,3070,1813.0,6150.0,541,33.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vargem-pequena-rio-de-janeiro-brasil,diciembre de 2026
+"Vargem Pequena, Rio de Janeiro (Brasil)",alquiler,Apartamentos,36,1940,,,342,36.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vargem-pequena-rio-de-janeiro-brasil,diciembre de 2026
+"Vargem Pequena, Rio de Janeiro (Brasil)",alquiler,Casas,53,5500,,,968,25.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vargem-pequena-rio-de-janeiro-brasil,diciembre de 2026
+"Vila Andrade, São Paulo (Brasil)",alquiler,todos,277,3300,2500.0,6000.0,581,54.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-andrade-sao-paulo-brasil,diciembre de 2026
+"Vila Andrade, São Paulo (Brasil)",alquiler,Apartamentos,270,3383,,,596,54.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-andrade-sao-paulo-brasil,diciembre de 2026
+"Vila Buarque, São Paulo (Brasil)",alquiler,todos,46,2400,1800.0,3042.0,423,60.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-buarque-sao-paulo-brasil,diciembre de 2026
+"Vila Carmosina, São Paulo (Brasil)",alquiler,todos,33,1533,1290.0,2170.0,270,34.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-carmosina-sao-paulo-brasil,diciembre de 2026
+"Vila Carrão, São Paulo (Brasil)",alquiler,todos,104,2470,1900.0,3500.0,435,41.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-carrao-sao-paulo-brasil,diciembre de 2026
+"Vila Carrão, São Paulo (Brasil)",alquiler,Apartamentos,67,2200,,,387,44.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-carrao-sao-paulo-brasil,diciembre de 2026
+"Vila Carrão, São Paulo (Brasil)",alquiler,Casas,31,3498,,,616,28.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-carrao-sao-paulo-brasil,diciembre de 2026
+"Vila Clementino, São Paulo (Brasil)",alquiler,todos,191,3300,2670.0,4500.0,581,95.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-clementino-sao-paulo-brasil,diciembre de 2026
+"Vila Clementino, São Paulo (Brasil)",alquiler,Apartamentos,103,3740,,,659,91.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-clementino-sao-paulo-brasil,diciembre de 2026
+"Vila Clementino, São Paulo (Brasil)",alquiler,Estudios y apartaestudios,70,2700,,,475,101.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-clementino-sao-paulo-brasil,diciembre de 2026
+"Vila Cordeiro, São Paulo (Brasil)",alquiler,todos,46,3950,3300.0,6875.0,696,106.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-cordeiro-sao-paulo-brasil,diciembre de 2026
+"Vila da Saúde, São Paulo (Brasil)",alquiler,todos,41,3000,1950.0,3300.0,528,51.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-da-saude-sao-paulo-brasil,diciembre de 2026
+"Vila da Serra, Nova Lima (Brasil)",alquiler,todos,37,6300,3800.0,16000.0,1109,79.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-da-serra-nova-lima-brasil,diciembre de 2026
+"Vila das Mercês, São Paulo (Brasil)",alquiler,todos,44,2030,1650.0,3200.0,357,41.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-das-merces-sao-paulo-brasil,diciembre de 2026
+"Vila Ema, São Paulo (Brasil)",alquiler,todos,45,1890,1460.0,2690.0,333,42.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-ema-sao-paulo-brasil,diciembre de 2026
+"Vila Esperança, São Paulo (Brasil)",alquiler,todos,53,1710,1410.0,2400.0,301,46.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-esperanca-sao-paulo-brasil,diciembre de 2026
+"Vila Formosa, São Paulo (Brasil)",alquiler,todos,84,2500,1885.0,4433.0,440,48.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-formosa-sao-paulo-brasil,diciembre de 2026
+"Vila Formosa, São Paulo (Brasil)",alquiler,Apartamentos,59,2300,,,405,53.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-formosa-sao-paulo-brasil,diciembre de 2026
+"Vila Gertrudes, São Paulo (Brasil)",alquiler,todos,31,11666,7499.0,18250.0,2054,116.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-gertrudes-sao-paulo-brasil,diciembre de 2026
+"Vila Gomes Cardim, São Paulo (Brasil)",alquiler,todos,61,4500,3100.0,8000.0,792,55.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-gomes-cardim-sao-paulo-brasil,diciembre de 2026
+"Vila Gomes Cardim, São Paulo (Brasil)",alquiler,Apartamentos,40,3800,,,669,54.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-gomes-cardim-sao-paulo-brasil,diciembre de 2026
+"Vila Guilherme, São Paulo (Brasil)",alquiler,todos,49,2200,1650.0,2599.0,387,51.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-guilherme-sao-paulo-brasil,diciembre de 2026
+"Vila Guilherme, São Paulo (Brasil)",alquiler,Apartamentos,40,2200,,,387,53.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-guilherme-sao-paulo-brasil,diciembre de 2026
+"Vila Gustavo, São Paulo (Brasil)",alquiler,todos,37,2350,1950.0,3060.0,414,47.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-gustavo-sao-paulo-brasil,diciembre de 2026
+"Vila Ipiranga, Porto Alegre (Brasil)",alquiler,todos,47,2410,1650.0,3350.0,424,42.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-ipiranga-porto-alegre-brasil,diciembre de 2026
+"Vila Ipiranga, Porto Alegre (Brasil)",alquiler,Apartamentos,40,2485,,,438,43.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-ipiranga-porto-alegre-brasil,diciembre de 2026
+"Vila Isabel, Rio de Janeiro (Brasil)",alquiler,todos,35,2980,2450.0,3750.0,525,32.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-isabel-rio-de-janeiro-brasil,diciembre de 2026
+"Vila Jacuí, São Paulo (Brasil)",alquiler,todos,31,1500,1370.0,2335.0,264,32.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-jacui-sao-paulo-brasil,diciembre de 2026
+"Vila Leopoldina, São Paulo (Brasil)",alquiler,todos,73,5000,3000.0,7000.0,880,69.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-leopoldina-sao-paulo-brasil,diciembre de 2026
+"Vila Leopoldina, São Paulo (Brasil)",alquiler,Apartamentos,65,5100,,,898,70.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-leopoldina-sao-paulo-brasil,diciembre de 2026
+"Vila Madalena, São Paulo (Brasil)",alquiler,todos,125,4500,2990.0,8000.0,792,87.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-madalena-sao-paulo-brasil,diciembre de 2026
+"Vila Madalena, São Paulo (Brasil)",alquiler,Apartamentos,68,4900,,,863,85.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-madalena-sao-paulo-brasil,diciembre de 2026
+"Vila Madalena, São Paulo (Brasil)",alquiler,Estudios y apartaestudios,32,2945,,,519,110.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-madalena-sao-paulo-brasil,diciembre de 2026
+"Vila Maria, São Paulo (Brasil)",alquiler,todos,41,1450,1100.0,2400.0,255,39.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-maria-sao-paulo-brasil,diciembre de 2026
+"Vila Mariana, São Paulo (Brasil)",alquiler,todos,519,3450,2700.0,5410.0,607,80.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-mariana-sao-paulo-brasil,diciembre de 2026
+"Vila Mariana, São Paulo (Brasil)",alquiler,Apartamentos,299,3800,,,669,72.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-mariana-sao-paulo-brasil,diciembre de 2026
+"Vila Mariana, São Paulo (Brasil)",alquiler,Casas,54,7500,,,1321,37.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-mariana-sao-paulo-brasil,diciembre de 2026
+"Vila Mariana, São Paulo (Brasil)",alquiler,Estudios y apartaestudios,145,2800,,,493,100.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-mariana-sao-paulo-brasil,diciembre de 2026
+"Vila Mascote, São Paulo (Brasil)",alquiler,todos,67,3189,2210.0,4850.0,562,51.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-mascote-sao-paulo-brasil,diciembre de 2026
+"Vila Mascote, São Paulo (Brasil)",alquiler,Apartamentos,56,3200,,,563,52.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-mascote-sao-paulo-brasil,diciembre de 2026
+"Vila Matilde, São Paulo (Brasil)",alquiler,todos,46,1815,1500.0,2353.0,320,41.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-matilde-sao-paulo-brasil,diciembre de 2026
+"Vila Mazzei, São Paulo (Brasil)",alquiler,todos,47,2150,1611.0,3150.0,379,45.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-mazzei-sao-paulo-brasil,diciembre de 2026
+"Vila Monumento, São Paulo (Brasil)",alquiler,todos,30,3360,2675.0,7668.0,592,45.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-monumento-sao-paulo-brasil,diciembre de 2026
+"Vila Nova Conceição, São Paulo (Brasil)",alquiler,todos,337,10000,5000.0,17500.0,1761,129.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-nova-conceicao-sao-paulo-brasil,diciembre de 2026
+"Vila Nova Conceição, São Paulo (Brasil)",alquiler,Apartamentos,304,10000,,,1761,132.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-nova-conceicao-sao-paulo-brasil,diciembre de 2026
+"Vila Nova, Porto Alegre (Brasil)",alquiler,todos,62,1500,1105.0,2274.0,264,26.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-nova-porto-alegre-brasil,diciembre de 2026
+"Vila Nova, Porto Alegre (Brasil)",alquiler,Apartamentos,47,1380,,,243,26.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-nova-porto-alegre-brasil,diciembre de 2026
+"Vila Olímpia, São Paulo (Brasil)",alquiler,todos,551,5750,4000.0,10550.0,1012,113.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-olimpia-sao-paulo-brasil,diciembre de 2026
+"Vila Olímpia, São Paulo (Brasil)",alquiler,Apartamentos,457,6300,,,1109,114.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-olimpia-sao-paulo-brasil,diciembre de 2026
+"Vila Olímpia, São Paulo (Brasil)",alquiler,Estudios y apartaestudios,68,3325,,,585,122.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-olimpia-sao-paulo-brasil,diciembre de 2026
+"Vila Prudente, São Paulo (Brasil)",alquiler,todos,108,2700,1948.0,3300.0,475,49.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-prudente-sao-paulo-brasil,diciembre de 2026
+"Vila Prudente, São Paulo (Brasil)",alquiler,Apartamentos,81,2650,,,467,54.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-prudente-sao-paulo-brasil,diciembre de 2026
+"Vila Ré, São Paulo (Brasil)",alquiler,todos,62,1675,1335.0,2200.0,295,43.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-re-sao-paulo-brasil,diciembre de 2026
+"Vila Ré, São Paulo (Brasil)",alquiler,Apartamentos,40,1650,,,291,45.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-re-sao-paulo-brasil,diciembre de 2026
+"Vila Regente Feijó, São Paulo (Brasil)",alquiler,todos,41,5000,3000.0,7000.0,880,42.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-regente-feijo-sao-paulo-brasil,diciembre de 2026
+"Vila Romana, São Paulo (Brasil)",alquiler,todos,50,4450,2950.0,7150.0,784,64.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-romana-sao-paulo-brasil,diciembre de 2026
+"Vila Romana, São Paulo (Brasil)",alquiler,Apartamentos,39,4400,,,775,66.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-romana-sao-paulo-brasil,diciembre de 2026
+"Vila Santa Clara, São Paulo (Brasil)",alquiler,todos,42,1925,1600.0,2818.0,339,42.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-santa-clara-sao-paulo-brasil,diciembre de 2026
+"Vila Santa Clara, São Paulo (Brasil)",alquiler,Apartamentos,30,1881,,,331,46.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-santa-clara-sao-paulo-brasil,diciembre de 2026
+"Vila Sônia, São Paulo (Brasil)",alquiler,todos,37,2990,2220.0,4000.0,526,57.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-sonia-sao-paulo-brasil,diciembre de 2026
+"Vila Suzana, São Paulo (Brasil)",alquiler,todos,45,5600,3300.0,9570.0,986,47.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-suzana-sao-paulo-brasil,diciembre de 2026
+"Vila Suzana, São Paulo (Brasil)",alquiler,Apartamentos,44,5300,,,933,48.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-suzana-sao-paulo-brasil,diciembre de 2026
+"Vila Uberabinha, São Paulo (Brasil)",alquiler,todos,31,6750,3031.0,12750.0,1189,79.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-uberabinha-sao-paulo-brasil,diciembre de 2026
+"Vila Valqueire, Rio de Janeiro (Brasil)",alquiler,todos,30,2050,1048.0,3288.0,361,22.0,BRL,Brasil,https://www.aptologia.com/estudios/indice-precios-alquiler-vila-valqueire-rio-de-janeiro-brasil,diciembre de 2026

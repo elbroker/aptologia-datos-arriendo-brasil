@@ -1,0 +1,219 @@
+ciudad,barrio,operacion,n,mediana_local,mediana_m2_local,moneda,pais,estudio_url,periodo
+Belo Horizonte (Brasil),Padre Eustáquio,alquiler,43,2850,32.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Palmeiras,alquiler,49,3000,44.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Carlos Prates,alquiler,35,3100,40.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Sagrada Família,alquiler,41,3199,35.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Ouro Preto,alquiler,53,3220,43.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Estoril,alquiler,58,3250,55.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Centro,alquiler,85,3375,35.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Santa Efigênia,alquiler,45,3500,40.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Castelo,alquiler,72,3800,40.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Dona Clara,alquiler,48,3800,40.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Barro Preto,alquiler,33,4200,40.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Serra,alquiler,50,4390,40.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Buritis,alquiler,208,4400,45.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Funcionários,alquiler,117,4500,60.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Santo Antônio,alquiler,53,4700,37.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Gutierrez,alquiler,38,4800,50.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Anchieta,alquiler,30,4890,45.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Sion,alquiler,42,5000,42.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Savassi,alquiler,43,5250,72.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Lourdes,alquiler,143,5800,71.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Santo Agostinho,alquiler,42,6635,66.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Santa Lúcia,alquiler,42,7515,37.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),Belvedere,alquiler,36,15635,59.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-belo-horizonte-brasil,diciembre de 2026
+Curitiba (Brasil),Centro,alquiler,211,2500,64.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-curitiba-brasil,diciembre de 2026
+Curitiba (Brasil),Água Verde,alquiler,66,2500,48.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-curitiba-brasil,diciembre de 2026
+Curitiba (Brasil),Portão,alquiler,38,2500,52.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-curitiba-brasil,diciembre de 2026
+Curitiba (Brasil),Rebouças,alquiler,30,2685,,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-curitiba-brasil,diciembre de 2026
+Curitiba (Brasil),Cristo Rei,alquiler,38,2700,50.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-curitiba-brasil,diciembre de 2026
+Curitiba (Brasil),Bigorrilho,alquiler,46,3900,55.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-curitiba-brasil,diciembre de 2026
+Curitiba (Brasil),Batel,alquiler,53,5000,76.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-curitiba-brasil,diciembre de 2026
+Curitiba (Brasil),Alto da Glória,alquiler,35,10080,220.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-curitiba-brasil,diciembre de 2026
+Porto Alegre (Brasil),Rubem Berta,alquiler,94,1300,27.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Vila Nova,alquiler,62,1500,26.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Morro Santana,alquiler,32,1565,29.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Humaitá,alquiler,59,1776,27.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Sarandi,alquiler,120,1800,26.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Cavalhada,alquiler,67,1860,29.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Centro Histórico,alquiler,286,1947,42.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Floresta,alquiler,63,2100,35.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Cidade Baixa,alquiler,114,2200,47.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Cristal,alquiler,59,2250,32.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Jardim Carvalho,alquiler,46,2290,36.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Nonoai,alquiler,51,2400,28.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Vila Ipiranga,alquiler,47,2410,42.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Partenon,alquiler,121,2450,40.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Santo Antônio,alquiler,30,2450,36.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Medianeira,alquiler,31,2496,28.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Teresópolis,alquiler,53,2600,34.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),São Geraldo,alquiler,56,2630,32.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Santana,alquiler,56,2675,36.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Azenha,alquiler,44,2745,41.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Jardim do Salso,alquiler,41,2816,50.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Santa Tereza,alquiler,38,2875,25.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Jardim Botânico,alquiler,62,2975,51.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Cristo Redentor,alquiler,47,3000,41.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Menino Deus,alquiler,91,3000,40.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Bom Jesus,alquiler,44,3081,44.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Passo D’areia,alquiler,71,3100,53.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),São João,alquiler,65,3190,40.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Passo da Areia,alquiler,47,3300,45.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Independência,alquiler,59,3370,47.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Boa Vista,alquiler,76,3500,68.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Tristeza,alquiler,66,3510,32.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Mont Serrat,alquiler,59,3550,52.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Jardim Itu,alquiler,56,3600,34.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Hípica,alquiler,36,3640,32.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Petrópolis,alquiler,221,3800,50.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Rio Branco,alquiler,81,3900,59.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Auxiliadora,alquiler,91,3963,68.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Jardim Lindóia,alquiler,30,4510,42.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Bela Vista,alquiler,52,4873,55.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Moinhos de Vento,alquiler,57,4920,60.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Ipanema,alquiler,51,4974,25.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Chácara das Pedras,alquiler,39,5630,36.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),Três Figueiras,alquiler,34,7425,75.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-porto-alegre-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Santa Cruz,alquiler,86,910,19.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Cosmos,alquiler,38,925,19.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Guaratiba,alquiler,103,1070,19.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Campo Grande,alquiler,352,1145,21.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Brás de Pina,alquiler,32,1175,18.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Piedade,alquiler,43,1270,24.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Madureira,alquiler,45,1280,23.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Olaria,alquiler,43,1500,26.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Irajá,alquiler,66,1590,27.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Engenho Novo,alquiler,38,1715,23.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Curicica,alquiler,61,1900,24.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Taquara,alquiler,221,2000,28.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Méier,alquiler,76,2000,25.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Vila Valqueire,alquiler,30,2050,22.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Todos Os Santos,alquiler,36,2350,28.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),São Cristóvão,alquiler,30,2455,48.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Centro,alquiler,145,2500,62.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Pechincha,alquiler,82,2725,28.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Jacarepaguá,alquiler,237,2850,43.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Vila Isabel,alquiler,35,2980,32.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Vargem Grande,alquiler,110,3018,26.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Vargem Pequena,alquiler,94,3070,33.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Freguesia (jacarepaguá),alquiler,80,3500,30.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Anil,alquiler,62,3800,32.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Tijuca,alquiler,110,3945,39.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Maracanã,alquiler,42,4095,38.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Barra Olímpica,alquiler,83,4400,60.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Recreio dos Bandeirantes,alquiler,529,4500,44.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Laranjeiras,alquiler,30,5000,58.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Botafogo,alquiler,74,5625,84.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Flamengo,alquiler,45,5850,80.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Copacabana,alquiler,208,6700,71.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Barra da Tijuca,alquiler,386,8000,68.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Leblon,alquiler,40,8552,118.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),Ipanema,alquiler,36,9450,123.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Maria,alquiler,41,1450,39.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Jacuí,alquiler,31,1500,32.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Artur Alvim,alquiler,51,1500,37.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Sapopemba,alquiler,35,1500,34.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Carmosina,alquiler,33,1533,34.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Cangaíba,alquiler,45,1600,29.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Itaquera,alquiler,146,1670,36.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Ré,alquiler,62,1675,43.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Campos Elíseos,alquiler,62,1700,52.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Esperança,alquiler,53,1710,46.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Sacomã,alquiler,49,1768,42.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Matilde,alquiler,46,1815,41.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Ema,alquiler,45,1890,42.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Jardim São Luís,alquiler,44,1900,49.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Freguesia do Ó,alquiler,110,1925,40.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Santa Clara,alquiler,42,1925,42.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Penha de França,alquiler,90,2000,42.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Campo Grande,alquiler,31,2000,48.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Piqueri,alquiler,40,2010,40.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Jaguaré,alquiler,56,2010,44.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila das Mercês,alquiler,44,2030,41.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Socorro,alquiler,40,2100,52.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Centro,alquiler,60,2105,63.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Mazzei,alquiler,47,2150,45.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Guilherme,alquiler,49,2200,51.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Brás,alquiler,90,2203,50.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Liberdade,alquiler,127,2290,58.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Belenzinho,alquiler,49,2300,63.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Jabaquara,alquiler,82,2300,48.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Jardim Íris,alquiler,39,2320,47.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Gustavo,alquiler,37,2350,47.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Buarque,alquiler,46,2400,60.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Jardim Ester Yolanda,alquiler,33,2459,46.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Carrão,alquiler,104,2470,41.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Cambuci,alquiler,155,2473,53.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),República,alquiler,62,2495,60.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Formosa,alquiler,84,2500,48.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Belém,alquiler,61,2510,60.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Santana,alquiler,208,2695,48.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Mooca,alquiler,287,2700,55.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Água Branca,alquiler,94,2700,64.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Prudente,alquiler,108,2700,49.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Casa Verde,alquiler,52,2700,43.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Jardim Marajoara,alquiler,74,2710,46.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Água Fria,alquiler,79,2900,44.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Barra Funda,alquiler,152,2935,70.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Sônia,alquiler,37,2990,57.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila da Saúde,alquiler,41,3000,51.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Ipiranga,alquiler,179,3000,67.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Bela Vista,alquiler,402,3000,74.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Lapa,alquiler,39,3000,64.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Saúde,alquiler,86,3000,52.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Tatuapé,alquiler,324,3055,57.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Santa Cecília,alquiler,130,3070,64.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Bosque da Saúde,alquiler,83,3100,55.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Mascote,alquiler,67,3189,51.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Consolação,alquiler,299,3200,85.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Tucuruvi,alquiler,51,3260,50.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Mirandópolis,alquiler,35,3299,61.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Andrade,alquiler,277,3300,54.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Clementino,alquiler,191,3300,95.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Jardim São Paulo(Zona Norte),alquiler,32,3300,68.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Butantã,alquiler,229,3300,100.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Monumento,alquiler,30,3360,45.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Mariana,alquiler,519,3450,80.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Morumbi,alquiler,136,3500,45.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Pompeia,alquiler,123,3500,77.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Santo Amaro,alquiler,222,3590,76.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Aclimação,alquiler,166,3875,53.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Sumarezinho,alquiler,45,3900,86.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Panamby,alquiler,115,3940,53.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Cordeiro,alquiler,46,3950,106.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Chácara Santo Antônio,alquiler,134,3995,84.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Chácara Inglesa,alquiler,51,4000,54.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Jardim Anália Franco,alquiler,79,4100,56.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Romana,alquiler,50,4450,64.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Madalena,alquiler,125,4500,87.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Perdizes,alquiler,311,4500,80.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Gomes Cardim,alquiler,61,4500,55.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Pinheiros,alquiler,694,4700,109.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Leopoldina,alquiler,73,5000,69.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Regente Feijó,alquiler,41,5000,42.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Planalto Paulista,alquiler,67,5100,65.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Paraíso,alquiler,184,5200,74.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Campo Belo,alquiler,297,5200,86.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Higienópolis,alquiler,113,5200,71.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Moema,alquiler,416,5500,95.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Suzana,alquiler,45,5600,47.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Olímpia,alquiler,551,5750,113.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Indianópolis,alquiler,165,6000,87.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Brooklin Paulista,alquiler,60,6000,87.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Brooklin,alquiler,486,6210,95.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Jardim das Acacias,alquiler,71,6500,112.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Jardim Paulista,alquiler,459,6600,83.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Uberabinha,alquiler,31,6750,79.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Cidade Monções,alquiler,95,7200,100.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Alto da Lapa,alquiler,31,7485,60.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Sumaré,alquiler,58,7975,48.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Itaim Bibi,alquiler,447,8000,107.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Cerqueira César,alquiler,175,8000,93.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Paraíso do Morumbi,alquiler,31,8172,53.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Real Parque,alquiler,44,8935,49.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Nova Conceição,alquiler,337,10000,129.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Jardins,alquiler,67,10500,110.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Vila Gertrudes,alquiler,31,11666,116.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Alto de Pinheiros,alquiler,37,16000,58.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Jardim América,alquiler,31,16500,110.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),Alto da Boa Vista,alquiler,34,23000,55.0,BRL,Brasil,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sao-paulo-brasil,diciembre de 2026

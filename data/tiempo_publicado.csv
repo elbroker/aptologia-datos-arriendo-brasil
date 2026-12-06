@@ -1,0 +1,10 @@
+lugar,operacion,n_retirados,mediana_dias,p25_dias,p75_dias,pct_7d,pct_30d,pais,estudio_url,periodo
+Belo Horizonte (Brasil),alquiler,1031,4,1,10,65.86,99.32,Brasil,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-belo-horizonte-brasil,diciembre de 2026
+Brasil,alquiler,26739,6,2,8,70.48,99.68,Brasil,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-brasil,diciembre de 2026
+Curitiba (Brasil),alquiler,297,4,1,10,66.33,99.33,Brasil,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-curitiba-brasil,diciembre de 2026
+Jaraguá do Sul (Brasil),alquiler,51,2,0,7,96.08,100.0,Brasil,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-jaragua-do-sul-brasil,diciembre de 2026
+Passo Fundo (Brasil),alquiler,50,2,2,2,78.0,100.0,Brasil,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-passo-fundo-brasil,diciembre de 2026
+Pelotas (Brasil),alquiler,82,7,2,8,56.1,100.0,Brasil,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-pelotas-brasil,diciembre de 2026
+Porto Alegre (Brasil),alquiler,715,5,1,11,63.22,99.3,Brasil,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-porto-alegre-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),alquiler,2639,4,1,10,68.02,99.2,Brasil,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+São Paulo (Brasil),alquiler,21127,6,4,8,71.2,99.76,Brasil,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-sao-paulo-brasil,diciembre de 2026

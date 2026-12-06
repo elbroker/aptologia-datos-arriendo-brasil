@@ -1,0 +1,166 @@
+lugar,operacion,rango_m2,n,mediana_local,mediana_m2_local,mediana_usd,moneda,pais,estudio_url,periodo
+"Aclimação, São Paulo (Brasil)",alquiler,<40,33,2300,75,405,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-aclimacao-sao-paulo-brasil,diciembre de 2026
+"Aclimação, São Paulo (Brasil)",alquiler,40-69,35,2760,56,486,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-aclimacao-sao-paulo-brasil,diciembre de 2026
+"Aclimação, São Paulo (Brasil)",alquiler,150+,43,10000,41,1761,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-aclimacao-sao-paulo-brasil,diciembre de 2026
+"Barra da Tijuca, Rio de Janeiro (Brasil)",alquiler,40-69,59,4200,76,740,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-barra-da-tijuca-rio-de-janeiro-brasil,diciembre de 2026
+"Barra da Tijuca, Rio de Janeiro (Brasil)",alquiler,70-99,107,5680,71,1000,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-barra-da-tijuca-rio-de-janeiro-brasil,diciembre de 2026
+"Barra da Tijuca, Rio de Janeiro (Brasil)",alquiler,100-149,71,8400,69,1479,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-barra-da-tijuca-rio-de-janeiro-brasil,diciembre de 2026
+"Barra da Tijuca, Rio de Janeiro (Brasil)",alquiler,150+,140,16000,60,2817,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-barra-da-tijuca-rio-de-janeiro-brasil,diciembre de 2026
+Belo Horizonte (Brasil),alquiler,<40,221,1700,64,299,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),alquiler,40-69,820,2700,49,475,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),alquiler,70-99,633,3490,42,615,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),alquiler,100-149,522,4300,36,757,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-belo-horizonte-brasil,diciembre de 2026
+Belo Horizonte (Brasil),alquiler,150+,862,6750,26,1189,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-belo-horizonte-brasil,diciembre de 2026
+Brasil,alquiler,<40,7268,2250,77,396,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-brasil,diciembre de 2026
+Brasil,alquiler,40-69,10931,2400,46,423,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-brasil,diciembre de 2026
+Brasil,alquiler,70-99,5317,3650,45,643,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-brasil,diciembre de 2026
+Brasil,alquiler,100-149,3819,5000,43,880,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-brasil,diciembre de 2026
+Brasil,alquiler,150+,5913,7500,28,1321,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-brasil,diciembre de 2026
+Brasília (Brasil),alquiler,<40,106,1575,61,277,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-brasilia-brasil,diciembre de 2026
+Brasília (Brasil),alquiler,40-69,59,4220,75,743,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-brasilia-brasil,diciembre de 2026
+Brasília (Brasil),alquiler,70-99,37,4000,52,704,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-brasilia-brasil,diciembre de 2026
+Brasília (Brasil),alquiler,150+,57,6800,22,1197,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-brasilia-brasil,diciembre de 2026
+"Brooklin, São Paulo (Brasil)",alquiler,<40,133,3131,114,551,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-brooklin-sao-paulo-brasil,diciembre de 2026
+"Brooklin, São Paulo (Brasil)",alquiler,40-69,82,5000,95,880,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-brooklin-sao-paulo-brasil,diciembre de 2026
+"Brooklin, São Paulo (Brasil)",alquiler,70-99,88,8520,101,1500,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-brooklin-sao-paulo-brasil,diciembre de 2026
+"Brooklin, São Paulo (Brasil)",alquiler,100-149,66,8576,69,1510,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-brooklin-sao-paulo-brasil,diciembre de 2026
+"Brooklin, São Paulo (Brasil)",alquiler,150+,117,15900,58,2800,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-brooklin-sao-paulo-brasil,diciembre de 2026
+"Buritis, Belo Horizonte (Brasil)",alquiler,40-69,46,2988,51,526,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-buritis-belo-horizonte-brasil,diciembre de 2026
+"Buritis, Belo Horizonte (Brasil)",alquiler,70-99,56,4050,49,713,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-buritis-belo-horizonte-brasil,diciembre de 2026
+"Buritis, Belo Horizonte (Brasil)",alquiler,100-149,60,5180,42,912,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-buritis-belo-horizonte-brasil,diciembre de 2026
+"Buritis, Belo Horizonte (Brasil)",alquiler,150+,40,7406,35,1304,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-buritis-belo-horizonte-brasil,diciembre de 2026
+"Campo Belo, São Paulo (Brasil)",alquiler,<40,72,3250,110,572,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-campo-belo-sao-paulo-brasil,diciembre de 2026
+"Campo Belo, São Paulo (Brasil)",alquiler,40-69,65,4450,83,784,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-campo-belo-sao-paulo-brasil,diciembre de 2026
+"Campo Belo, São Paulo (Brasil)",alquiler,70-99,36,5200,68,916,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-campo-belo-sao-paulo-brasil,diciembre de 2026
+"Campo Belo, São Paulo (Brasil)",alquiler,100-149,32,11750,90,2069,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-campo-belo-sao-paulo-brasil,diciembre de 2026
+"Campo Belo, São Paulo (Brasil)",alquiler,150+,90,15435,65,2718,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-campo-belo-sao-paulo-brasil,diciembre de 2026
+"Campo Grande, Rio de Janeiro (Brasil)",alquiler,40-69,251,1000,22,176,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-campo-grande-rio-de-janeiro-brasil,diciembre de 2026
+"Campo Grande, Rio de Janeiro (Brasil)",alquiler,70-99,33,1880,23,331,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-campo-grande-rio-de-janeiro-brasil,diciembre de 2026
+"Campo Grande, Rio de Janeiro (Brasil)",alquiler,150+,33,3500,15,616,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-campo-grande-rio-de-janeiro-brasil,diciembre de 2026
+"Centro Histórico, Porto Alegre (Brasil)",alquiler,<40,121,1570,54,276,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-centro-historico-porto-alegre-brasil,diciembre de 2026
+"Centro Histórico, Porto Alegre (Brasil)",alquiler,40-69,98,1947,42,343,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-centro-historico-porto-alegre-brasil,diciembre de 2026
+"Centro Histórico, Porto Alegre (Brasil)",alquiler,70-99,37,2210,29,389,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-centro-historico-porto-alegre-brasil,diciembre de 2026
+"Cerqueira César, São Paulo (Brasil)",alquiler,40-69,37,5200,98,916,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-cerqueira-cesar-sao-paulo-brasil,diciembre de 2026
+"Cerqueira César, São Paulo (Brasil)",alquiler,70-99,33,9400,127,1655,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-cerqueira-cesar-sao-paulo-brasil,diciembre de 2026
+"Cerqueira César, São Paulo (Brasil)",alquiler,100-149,33,8925,74,1572,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-cerqueira-cesar-sao-paulo-brasil,diciembre de 2026
+"Cerqueira César, São Paulo (Brasil)",alquiler,150+,46,17425,77,3068,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-cerqueira-cesar-sao-paulo-brasil,diciembre de 2026
+"Copacabana, Rio de Janeiro (Brasil)",alquiler,40-69,36,4825,97,850,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-copacabana-rio-de-janeiro-brasil,diciembre de 2026
+"Copacabana, Rio de Janeiro (Brasil)",alquiler,70-99,44,6000,72,1056,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-copacabana-rio-de-janeiro-brasil,diciembre de 2026
+"Copacabana, Rio de Janeiro (Brasil)",alquiler,100-149,55,7725,70,1360,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-copacabana-rio-de-janeiro-brasil,diciembre de 2026
+"Copacabana, Rio de Janeiro (Brasil)",alquiler,150+,51,9000,46,1585,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-copacabana-rio-de-janeiro-brasil,diciembre de 2026
+Curitiba (Brasil),alquiler,<40,313,2200,78,387,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-curitiba-brasil,diciembre de 2026
+Curitiba (Brasil),alquiler,40-69,330,2500,48,440,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-curitiba-brasil,diciembre de 2026
+Curitiba (Brasil),alquiler,70-99,147,3500,41,616,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-curitiba-brasil,diciembre de 2026
+Curitiba (Brasil),alquiler,100-149,131,4500,37,792,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-curitiba-brasil,diciembre de 2026
+Curitiba (Brasil),alquiler,150+,187,7250,30,1277,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-curitiba-brasil,diciembre de 2026
+Florianópolis (Brasil),alquiler,<40,30,2500,88,440,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-florianopolis-brasil,diciembre de 2026
+Florianópolis (Brasil),alquiler,40-69,33,3500,65,616,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-florianopolis-brasil,diciembre de 2026
+Florianópolis (Brasil),alquiler,70-99,37,5100,62,898,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-florianopolis-brasil,diciembre de 2026
+Florianópolis (Brasil),alquiler,150+,33,11000,46,1937,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-florianopolis-brasil,diciembre de 2026
+"Indianópolis, São Paulo (Brasil)",alquiler,<40,46,3215,119,566,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-indianopolis-sao-paulo-brasil,diciembre de 2026
+"Indianópolis, São Paulo (Brasil)",alquiler,40-69,33,4165,88,733,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-indianopolis-sao-paulo-brasil,diciembre de 2026
+"Indianópolis, São Paulo (Brasil)",alquiler,100-149,33,8500,69,1497,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-indianopolis-sao-paulo-brasil,diciembre de 2026
+"Indianópolis, São Paulo (Brasil)",alquiler,150+,36,15000,71,2641,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-indianopolis-sao-paulo-brasil,diciembre de 2026
+"Itaim Bibi, São Paulo (Brasil)",alquiler,<40,41,5000,162,880,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-itaim-bibi-sao-paulo-brasil,diciembre de 2026
+"Itaim Bibi, São Paulo (Brasil)",alquiler,40-69,121,5630,114,991,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-itaim-bibi-sao-paulo-brasil,diciembre de 2026
+"Itaim Bibi, São Paulo (Brasil)",alquiler,70-99,83,7400,84,1303,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-itaim-bibi-sao-paulo-brasil,diciembre de 2026
+"Itaim Bibi, São Paulo (Brasil)",alquiler,100-149,112,10000,93,1761,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-itaim-bibi-sao-paulo-brasil,diciembre de 2026
+"Itaim Bibi, São Paulo (Brasil)",alquiler,150+,88,19500,96,3434,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-itaim-bibi-sao-paulo-brasil,diciembre de 2026
+Jaraguá do Sul (Brasil),alquiler,40-69,66,2200,42,387,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-jaragua-do-sul-brasil,diciembre de 2026
+Jaraguá do Sul (Brasil),alquiler,70-99,38,2800,36,493,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-jaragua-do-sul-brasil,diciembre de 2026
+Jaraguá do Sul (Brasil),alquiler,100-149,31,4480,36,789,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-jaragua-do-sul-brasil,diciembre de 2026
+Jaraguá do Sul (Brasil),alquiler,150+,62,6000,26,1056,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-jaragua-do-sul-brasil,diciembre de 2026
+"Jardim Paulista, São Paulo (Brasil)",alquiler,<40,83,3050,100,537,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-jardim-paulista-sao-paulo-brasil,diciembre de 2026
+"Jardim Paulista, São Paulo (Brasil)",alquiler,40-69,105,4000,86,704,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-jardim-paulista-sao-paulo-brasil,diciembre de 2026
+"Jardim Paulista, São Paulo (Brasil)",alquiler,70-99,50,6996,91,1232,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-jardim-paulista-sao-paulo-brasil,diciembre de 2026
+"Jardim Paulista, São Paulo (Brasil)",alquiler,100-149,101,8500,78,1497,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-jardim-paulista-sao-paulo-brasil,diciembre de 2026
+"Jardim Paulista, São Paulo (Brasil)",alquiler,150+,119,15000,68,2641,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-jardim-paulista-sao-paulo-brasil,diciembre de 2026
+"Lourdes, Belo Horizonte (Brasil)",alquiler,40-69,44,4550,87,801,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-lourdes-belo-horizonte-brasil,diciembre de 2026
+"Lourdes, Belo Horizonte (Brasil)",alquiler,70-99,35,5500,68,968,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-lourdes-belo-horizonte-brasil,diciembre de 2026
+"Lourdes, Belo Horizonte (Brasil)",alquiler,150+,34,15750,45,2773,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-lourdes-belo-horizonte-brasil,diciembre de 2026
+"Moema, São Paulo (Brasil)",alquiler,<40,126,3367,122,593,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-moema-sao-paulo-brasil,diciembre de 2026
+"Moema, São Paulo (Brasil)",alquiler,40-69,90,4500,96,792,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-moema-sao-paulo-brasil,diciembre de 2026
+"Moema, São Paulo (Brasil)",alquiler,70-99,63,6460,71,1137,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-moema-sao-paulo-brasil,diciembre de 2026
+"Moema, São Paulo (Brasil)",alquiler,100-149,59,10500,89,1849,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-moema-sao-paulo-brasil,diciembre de 2026
+"Moema, São Paulo (Brasil)",alquiler,150+,77,15799,75,2782,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-moema-sao-paulo-brasil,diciembre de 2026
+"Mooca, São Paulo (Brasil)",alquiler,<40,106,2000,66,352,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-mooca-sao-paulo-brasil,diciembre de 2026
+"Mooca, São Paulo (Brasil)",alquiler,40-69,86,2800,54,493,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-mooca-sao-paulo-brasil,diciembre de 2026
+"Mooca, São Paulo (Brasil)",alquiler,70-99,34,3735,48,658,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-mooca-sao-paulo-brasil,diciembre de 2026
+"Mooca, São Paulo (Brasil)",alquiler,100-149,32,6200,48,1092,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-mooca-sao-paulo-brasil,diciembre de 2026
+Novo Hamburgo (Brasil),alquiler,40-69,63,2200,40,387,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-novo-hamburgo-brasil,diciembre de 2026
+Novo Hamburgo (Brasil),alquiler,70-99,45,3100,36,546,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-novo-hamburgo-brasil,diciembre de 2026
+Novo Hamburgo (Brasil),alquiler,150+,38,6050,24,1065,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-novo-hamburgo-brasil,diciembre de 2026
+"Paraíso, São Paulo (Brasil)",alquiler,<40,40,2850,118,502,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-paraiso-sao-paulo-brasil,diciembre de 2026
+"Paraíso, São Paulo (Brasil)",alquiler,40-69,42,3950,84,696,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-paraiso-sao-paulo-brasil,diciembre de 2026
+"Paraíso, São Paulo (Brasil)",alquiler,100-149,35,6500,50,1145,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-paraiso-sao-paulo-brasil,diciembre de 2026
+"Paraíso, São Paulo (Brasil)",alquiler,150+,49,9000,52,1585,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-paraiso-sao-paulo-brasil,diciembre de 2026
+Passo Fundo (Brasil),alquiler,<40,40,1640,55,289,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-passo-fundo-brasil,diciembre de 2026
+Passo Fundo (Brasil),alquiler,40-69,49,1650,32,291,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-passo-fundo-brasil,diciembre de 2026
+Passo Fundo (Brasil),alquiler,70-99,32,3800,42,669,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-passo-fundo-brasil,diciembre de 2026
+Passo Fundo (Brasil),alquiler,150+,38,6500,22,1145,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-passo-fundo-brasil,diciembre de 2026
+Pelotas (Brasil),alquiler,<40,41,1800,53,317,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-pelotas-brasil,diciembre de 2026
+Pelotas (Brasil),alquiler,40-69,77,1380,26,243,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-pelotas-brasil,diciembre de 2026
+Pelotas (Brasil),alquiler,150+,41,4900,20,863,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-pelotas-brasil,diciembre de 2026
+"Perdizes, São Paulo (Brasil)",alquiler,<40,110,2750,100,484,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-perdizes-sao-paulo-brasil,diciembre de 2026
+"Perdizes, São Paulo (Brasil)",alquiler,40-69,49,3930,76,692,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-perdizes-sao-paulo-brasil,diciembre de 2026
+"Perdizes, São Paulo (Brasil)",alquiler,70-99,43,5200,60,916,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-perdizes-sao-paulo-brasil,diciembre de 2026
+"Perdizes, São Paulo (Brasil)",alquiler,100-149,52,6489,54,1142,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-perdizes-sao-paulo-brasil,diciembre de 2026
+"Perdizes, São Paulo (Brasil)",alquiler,150+,57,12590,48,2217,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-perdizes-sao-paulo-brasil,diciembre de 2026
+"Petrópolis, Porto Alegre (Brasil)",alquiler,40-69,81,3300,69,581,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-petropolis-porto-alegre-brasil,diciembre de 2026
+"Petrópolis, Porto Alegre (Brasil)",alquiler,70-99,57,4600,49,810,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-petropolis-porto-alegre-brasil,diciembre de 2026
+"Petrópolis, Porto Alegre (Brasil)",alquiler,100-149,39,4400,34,775,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-petropolis-porto-alegre-brasil,diciembre de 2026
+"Pinheiros, São Paulo (Brasil)",alquiler,<40,284,3325,120,585,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-pinheiros-sao-paulo-brasil,diciembre de 2026
+"Pinheiros, São Paulo (Brasil)",alquiler,40-69,178,5000,100,880,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-pinheiros-sao-paulo-brasil,diciembre de 2026
+"Pinheiros, São Paulo (Brasil)",alquiler,70-99,138,8150,107,1435,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-pinheiros-sao-paulo-brasil,diciembre de 2026
+"Pinheiros, São Paulo (Brasil)",alquiler,100-149,59,8000,75,1409,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-pinheiros-sao-paulo-brasil,diciembre de 2026
+"Pinheiros, São Paulo (Brasil)",alquiler,150+,32,16845,83,2966,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-pinheiros-sao-paulo-brasil,diciembre de 2026
+Porto Alegre (Brasil),alquiler,<40,582,1849,63,325,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),alquiler,40-69,1505,1976,38,348,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),alquiler,70-99,627,3000,37,528,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),alquiler,100-149,323,3690,31,650,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-porto-alegre-brasil,diciembre de 2026
+Porto Alegre (Brasil),alquiler,150+,615,6260,23,1102,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-porto-alegre-brasil,diciembre de 2026
+"Recreio dos Bandeirantes, Rio de Janeiro (Brasil)",alquiler,40-69,100,3000,56,528,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-recreio-dos-bandeirantes-rio-de-janeiro-brasil,diciembre de 2026
+"Recreio dos Bandeirantes, Rio de Janeiro (Brasil)",alquiler,70-99,129,3800,48,669,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-recreio-dos-bandeirantes-rio-de-janeiro-brasil,diciembre de 2026
+"Recreio dos Bandeirantes, Rio de Janeiro (Brasil)",alquiler,100-149,61,4500,39,792,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-recreio-dos-bandeirantes-rio-de-janeiro-brasil,diciembre de 2026
+"Recreio dos Bandeirantes, Rio de Janeiro (Brasil)",alquiler,150+,208,9000,32,1585,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-recreio-dos-bandeirantes-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),alquiler,<40,385,1780,57,313,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),alquiler,40-69,1873,1620,32,285,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),alquiler,70-99,958,3300,41,581,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),alquiler,100-149,532,3925,34,691,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+Rio de Janeiro (Brasil),alquiler,150+,864,6076,22,1070,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-rio-de-janeiro-brasil,diciembre de 2026
+"Santana, São Paulo (Brasil)",alquiler,<40,42,2048,67,361,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-santana-sao-paulo-brasil,diciembre de 2026
+"Santana, São Paulo (Brasil)",alquiler,40-69,78,2485,50,438,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-santana-sao-paulo-brasil,diciembre de 2026
+"Santana, São Paulo (Brasil)",alquiler,70-99,35,3300,38,581,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-santana-sao-paulo-brasil,diciembre de 2026
+"Santo Amaro, São Paulo (Brasil)",alquiler,<40,87,2600,90,458,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-santo-amaro-sao-paulo-brasil,diciembre de 2026
+"Santo Amaro, São Paulo (Brasil)",alquiler,40-69,41,3780,73,666,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-santo-amaro-sao-paulo-brasil,diciembre de 2026
+"Santo Amaro, São Paulo (Brasil)",alquiler,100-149,31,7000,62,1233,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-santo-amaro-sao-paulo-brasil,diciembre de 2026
+"Santo Amaro, São Paulo (Brasil)",alquiler,150+,38,12000,40,2113,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-santo-amaro-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),alquiler,<40,5107,2390,82,421,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),alquiler,40-69,5249,2711,53,477,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),alquiler,70-99,2298,4595,57,809,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),alquiler,100-149,1862,6495,54,1144,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-sao-paulo-brasil,diciembre de 2026
+São Paulo (Brasil),alquiler,150+,2252,8735,35,1538,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-sao-paulo-brasil,diciembre de 2026
+"Tatuapé, São Paulo (Brasil)",alquiler,<40,81,2200,68,387,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-tatuape-sao-paulo-brasil,diciembre de 2026
+"Tatuapé, São Paulo (Brasil)",alquiler,40-69,115,2900,57,511,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-tatuape-sao-paulo-brasil,diciembre de 2026
+"Tatuapé, São Paulo (Brasil)",alquiler,70-99,53,4080,53,718,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-tatuape-sao-paulo-brasil,diciembre de 2026
+"Tatuapé, São Paulo (Brasil)",alquiler,100-149,32,7250,60,1277,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-tatuape-sao-paulo-brasil,diciembre de 2026
+"Tatuapé, São Paulo (Brasil)",alquiler,150+,43,7200,35,1268,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-tatuape-sao-paulo-brasil,diciembre de 2026
+"Vila Andrade, São Paulo (Brasil)",alquiler,<40,35,2050,66,361,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-vila-andrade-sao-paulo-brasil,diciembre de 2026
+"Vila Andrade, São Paulo (Brasil)",alquiler,40-69,110,2675,53,471,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-vila-andrade-sao-paulo-brasil,diciembre de 2026
+"Vila Andrade, São Paulo (Brasil)",alquiler,70-99,53,4420,55,778,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-vila-andrade-sao-paulo-brasil,diciembre de 2026
+"Vila Andrade, São Paulo (Brasil)",alquiler,100-149,38,6279,51,1106,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-vila-andrade-sao-paulo-brasil,diciembre de 2026
+"Vila Andrade, São Paulo (Brasil)",alquiler,150+,40,9100,47,1602,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-vila-andrade-sao-paulo-brasil,diciembre de 2026
+"Vila Mariana, São Paulo (Brasil)",alquiler,<40,219,2800,104,493,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-vila-mariana-sao-paulo-brasil,diciembre de 2026
+"Vila Mariana, São Paulo (Brasil)",alquiler,40-69,117,3500,71,616,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-vila-mariana-sao-paulo-brasil,diciembre de 2026
+"Vila Mariana, São Paulo (Brasil)",alquiler,70-99,67,4200,51,740,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-vila-mariana-sao-paulo-brasil,diciembre de 2026
+"Vila Mariana, São Paulo (Brasil)",alquiler,100-149,45,6000,49,1056,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-vila-mariana-sao-paulo-brasil,diciembre de 2026
+"Vila Mariana, São Paulo (Brasil)",alquiler,150+,69,8530,41,1502,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-vila-mariana-sao-paulo-brasil,diciembre de 2026
+"Vila Nova Conceição, São Paulo (Brasil)",alquiler,<40,65,4000,140,704,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-vila-nova-conceicao-sao-paulo-brasil,diciembre de 2026
+"Vila Nova Conceição, São Paulo (Brasil)",alquiler,40-69,80,5900,118,1039,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-vila-nova-conceicao-sao-paulo-brasil,diciembre de 2026
+"Vila Nova Conceição, São Paulo (Brasil)",alquiler,70-99,60,10000,131,1761,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-vila-nova-conceicao-sao-paulo-brasil,diciembre de 2026
+"Vila Nova Conceição, São Paulo (Brasil)",alquiler,100-149,62,15000,126,2641,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-vila-nova-conceicao-sao-paulo-brasil,diciembre de 2026
+"Vila Nova Conceição, São Paulo (Brasil)",alquiler,150+,69,25000,124,4402,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-vila-nova-conceicao-sao-paulo-brasil,diciembre de 2026
+"Vila Olímpia, São Paulo (Brasil)",alquiler,<40,164,3500,129,616,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-vila-olimpia-sao-paulo-brasil,diciembre de 2026
+"Vila Olímpia, São Paulo (Brasil)",alquiler,40-69,168,5654,107,996,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-vila-olimpia-sao-paulo-brasil,diciembre de 2026
+"Vila Olímpia, São Paulo (Brasil)",alquiler,70-99,113,7400,94,1303,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-vila-olimpia-sao-paulo-brasil,diciembre de 2026
+"Vila Olímpia, São Paulo (Brasil)",alquiler,100-149,87,14000,112,2465,BRL,Brasil,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-vila-olimpia-sao-paulo-brasil,diciembre de 2026
